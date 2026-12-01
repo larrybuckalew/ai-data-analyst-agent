@@ -1,0 +1,97 @@
+year,state,county,market,issuer,plan_name,plan_type,metal_level,monthly_premium,annual_deductible,max_out_of_pocket,star_rating
+2026,FL,Broward,ACA Marketplace,Gulf Breeze Benefits,Gulf Gold Preferred,PPO,Gold,712.52,1400,7050,
+2026,FL,Broward,ACA Marketplace,Mangrove Health Plans,Mangrove Silver Value,PPO,Silver,544.96,4750,8750,
+2026,FL,Broward,ACA Marketplace,Mangrove Health Plans,Mangrove Silver Value EPO,EPO,Silver,549.86,5150,8500,
+2026,FL,Broward,ACA Marketplace,Oakleaf Medical,Oakleaf Bronze Basic,PPO,Bronze,430.03,6750,9500,
+2026,FL,Broward,ACA Marketplace,Oakleaf Medical,Oakleaf Platinum Elite,PPO,Platinum,874.91,250,4600,
+2026,FL,Broward,Medicare Advantage,Bayou Star Medicare,Bayou Complete PPO,PPO,,43.58,0,3500,5.0
+2026,FL,Broward,Medicare Advantage,Osprey Advantage,Osprey Prime HMO,HMO,,0.00,500,5900,3.5
+2026,FL,Broward,Medicare Advantage,Sunset Coast Advantage,Sunset Giveback PPO,PPO,,0.00,500,5900,3.0
+2026,FL,Collier,ACA Marketplace,Gulf Breeze Benefits,Gulf Bronze Saver,PPO,Bronze,402.63,6600,9400,
+2026,FL,Collier,ACA Marketplace,Gulf Breeze Benefits,Gulf Gold Preferred,EPO,Gold,649.48,1400,7000,
+2026,FL,Collier,ACA Marketplace,Gulf Breeze Benefits,Gulf Silver Standard,PPO,Silver,573.67,4500,9100,
+2026,FL,Collier,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard,HMO,Silver,541.89,4650,8250,
+2026,FL,Collier,ACA Marketplace,Sandhill Mutual,Sandhill Platinum Premier,EPO,Platinum,893.61,250,4400,
+2026,FL,Collier,Medicare Advantage,Bayou Star Medicare,Bayou Prime PPO,PPO,,0.00,0,3500,4.0
+2026,FL,Collier,Medicare Advantage,Osprey Advantage,Osprey Complete HMO,HMO,,65.13,150,7550,4.0
+2026,FL,Collier,Medicare Advantage,Palm Harbor Advantage,Palm Complete PPO,PPO,,0.00,250,7550,3.0
+2026,FL,Duval,ACA Marketplace,Citrus Grove Health,Citrus Bronze Saver,PPO,Bronze,399.98,7200,9300,
+2026,FL,Duval,ACA Marketplace,Gulf Breeze Benefits,Gulf Gold Plus,PPO,Gold,660.77,1350,7250,
+2026,FL,Duval,ACA Marketplace,Gulf Breeze Benefits,Gulf Platinum Elite,HMO,Platinum,726.16,250,4500,
+2026,FL,Duval,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Select,HMO,Silver,466.56,4700,8700,
+2026,FL,Duval,ACA Marketplace,Sandhill Mutual,Sandhill Silver Select,HMO,Silver,538.39,4450,9100,
+2026,FL,Duval,Medicare Advantage,Bayou Star Medicare,Bayou Prime PPO,PPO,,16.20,150,5900,3.5
+2026,FL,Duval,Medicare Advantage,Osprey Advantage,Osprey Choice PPO,PPO,,58.95,0,8300,4.5
+2026,FL,Duval,Medicare Advantage,Osprey Advantage,Osprey Giveback HMO,HMO,,0.00,0,7550,5.0
+2026,FL,Hillsborough,ACA Marketplace,Gulf Breeze Benefits,Gulf Bronze Basic,PPO,Bronze,415.84,7250,9400,
+2026,FL,Hillsborough,ACA Marketplace,Mangrove Health Plans,Mangrove Platinum Elite,PPO,Platinum,716.25,250,4450,
+2026,FL,Hillsborough,ACA Marketplace,Oakleaf Medical,Oakleaf Gold Plus,PPO,Gold,600.41,1500,7050,
+2026,FL,Hillsborough,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard,PPO,Silver,487.80,5100,8650,
+2026,FL,Hillsborough,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard PPO,PPO,Silver,507.52,5300,8600,
+2026,FL,Hillsborough,Medicare Advantage,Bayou Star Medicare,Bayou Complete PPO,PPO,,60.72,250,4500,5.0
+2026,FL,Hillsborough,Medicare Advantage,Palm Harbor Advantage,Palm Complete PPO,PPO,,35.93,250,6700,4.0
+2026,FL,Hillsborough,Medicare Advantage,Sunset Coast Advantage,Sunset Prime HMO,HMO,,36.19,0,6700,3.5
+2026,FL,Lee,ACA Marketplace,Gulf Breeze Benefits,Gulf Silver Standard,EPO,Silver,511.19,5150,8350,
+2026,FL,Lee,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard,HMO,Silver,507.62,4400,8550,
+2026,FL,Lee,ACA Marketplace,Sandhill Mutual,Sandhill Bronze Saver,HMO,Bronze,405.68,7450,9100,
+2026,FL,Lee,ACA Marketplace,Sandhill Mutual,Sandhill Gold Complete,EPO,Gold,667.20,1400,7300,
+2026,FL,Lee,Medicare Advantage,Osprey Advantage,Osprey Complete PPO,PPO,,53.12,0,8300,4.5
+2026,FL,Lee,Medicare Advantage,Sunset Coast Advantage,Sunset Choice HMO,HMO,,39.65,0,4500,4.0
+2026,FL,Leon,ACA Marketplace,Gulf Breeze Benefits,Gulf Bronze Basic,PPO,Bronze,362.59,7900,9300,
+2026,FL,Leon,ACA Marketplace,Mangrove Health Plans,Mangrove Gold Complete,HMO,Gold,555.61,1600,7050,
+2026,FL,Leon,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Value,EPO,Silver,418.50,4850,8950,
+2026,FL,Leon,ACA Marketplace,Sandhill Mutual,Sandhill Silver Value,PPO,Silver,479.35,5250,8300,
+2026,FL,Leon,Medicare Advantage,Palm Harbor Advantage,Palm Giveback PPO,PPO,,0.00,0,4500,3.5
+2026,FL,Leon,Medicare Advantage,Sunset Coast Advantage,Sunset Choice HMO,HMO,,14.43,500,7550,3.0
+2026,FL,Leon,Medicare Advantage,Sunset Coast Advantage,Sunset Giveback PPO,PPO,,0.00,500,6700,4.0
+2026,FL,Manatee,ACA Marketplace,Citrus Grove Health,Citrus Bronze Saver,HMO,Bronze,396.74,7700,9500,
+2026,FL,Manatee,ACA Marketplace,Citrus Grove Health,Citrus Gold Complete,EPO,Gold,662.68,1550,6950,
+2026,FL,Manatee,ACA Marketplace,Citrus Grove Health,Citrus Platinum Premier,PPO,Platinum,741.94,250,4400,
+2026,FL,Manatee,ACA Marketplace,Gulf Breeze Benefits,Gulf Silver Select,PPO,Silver,529.14,4450,8950,
+2026,FL,Manatee,ACA Marketplace,Mangrove Health Plans,Mangrove Silver Standard,HMO,Silver,482.93,5000,8750,
+2026,FL,Manatee,Medicare Advantage,Palm Harbor Advantage,Palm Giveback PPO,PPO,,0.00,150,3500,3.0
+2026,FL,Manatee,Medicare Advantage,Palm Harbor Advantage,Palm Prime HMO,HMO,,0.00,0,8300,4.0
+2026,FL,Miami-Dade,ACA Marketplace,Citrus Grove Health,Citrus Gold Preferred,EPO,Gold,713.00,1600,6950,
+2026,FL,Miami-Dade,ACA Marketplace,Citrus Grove Health,Citrus Silver Select,PPO,Silver,623.96,4400,8550,
+2026,FL,Miami-Dade,ACA Marketplace,Gulf Breeze Benefits,Gulf Silver Select,HMO,Silver,554.33,4650,8350,
+2026,FL,Miami-Dade,ACA Marketplace,Sandhill Mutual,Sandhill Bronze Essential,PPO,Bronze,429.21,7250,8900,
+2026,FL,Miami-Dade,Medicare Advantage,Bayou Star Medicare,Bayou Giveback PPO,PPO,,0.00,0,3500,5.0
+2026,FL,Miami-Dade,Medicare Advantage,Palm Harbor Advantage,Palm Giveback PPO,PPO,,0.00,0,8300,3.5
+2026,FL,Orange,ACA Marketplace,Citrus Grove Health,Citrus Gold Plus,PPO,Gold,614.75,1400,7200,
+2026,FL,Orange,ACA Marketplace,Citrus Grove Health,Citrus Silver Standard,HMO,Silver,521.85,4800,8900,
+2026,FL,Orange,ACA Marketplace,Citrus Grove Health,Citrus Silver Value,EPO,Silver,574.78,4450,8800,
+2026,FL,Orange,ACA Marketplace,Mangrove Health Plans,Mangrove Bronze Essential,HMO,Bronze,435.00,7600,8950,
+2026,FL,Orange,Medicare Advantage,Osprey Advantage,Osprey Choice PPO,PPO,,26.93,0,5900,3.5
+2026,FL,Orange,Medicare Advantage,Osprey Advantage,Osprey Complete PPO,PPO,,53.65,0,4500,3.5
+2026,FL,Osceola,ACA Marketplace,Gulf Breeze Benefits,Gulf Silver Standard,EPO,Silver,492.65,5250,8950,
+2026,FL,Osceola,ACA Marketplace,Mangrove Health Plans,Mangrove Bronze Essential,EPO,Bronze,392.09,7400,8800,
+2026,FL,Osceola,ACA Marketplace,Mangrove Health Plans,Mangrove Gold Plus,PPO,Gold,588.70,1450,6850,
+2026,FL,Osceola,ACA Marketplace,Sandhill Mutual,Sandhill Silver Value,PPO,Silver,528.67,4350,8450,
+2026,FL,Osceola,Medicare Advantage,Sunset Coast Advantage,Sunset Choice PPO,PPO,,46.38,250,8300,4.0
+2026,FL,Osceola,Medicare Advantage,Sunset Coast Advantage,Sunset Giveback PPO,PPO,,0.00,250,5900,3.5
+2026,FL,Pasco,ACA Marketplace,Citrus Grove Health,Citrus Bronze Essential,PPO,Bronze,381.37,7850,9350,
+2026,FL,Pasco,ACA Marketplace,Gulf Breeze Benefits,Gulf Gold Preferred,EPO,Gold,594.10,1400,6850,
+2026,FL,Pasco,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Select,PPO,Silver,447.52,4950,9100,
+2026,FL,Pasco,ACA Marketplace,Sandhill Mutual,Sandhill Silver Value,HMO,Silver,493.96,5200,8750,
+2026,FL,Pasco,Medicare Advantage,Osprey Advantage,Osprey Giveback PPO,PPO,,0.00,150,5900,3.0
+2026,FL,Pasco,Medicare Advantage,Osprey Advantage,Osprey Prime HMO,HMO,,46.40,0,3500,4.0
+2026,FL,Pinellas,ACA Marketplace,Citrus Grove Health,Citrus Bronze Basic,PPO,Bronze,419.52,7850,9650,
+2026,FL,Pinellas,ACA Marketplace,Mangrove Health Plans,Mangrove Gold Preferred,EPO,Gold,687.48,1500,7500,
+2026,FL,Pinellas,ACA Marketplace,Sandhill Mutual,Sandhill Silver Select,PPO,Silver,556.27,4700,8450,
+2026,FL,Pinellas,ACA Marketplace,Sandhill Mutual,Sandhill Silver Standard,HMO,Silver,556.16,5200,8600,
+2026,FL,Pinellas,Medicare Advantage,Bayou Star Medicare,Bayou Prime PPO,PPO,,56.01,250,5900,4.0
+2026,FL,Pinellas,Medicare Advantage,Sunset Coast Advantage,Sunset Choice PPO,PPO,,9.25,0,6700,4.0
+2026,FL,Pinellas,Medicare Advantage,Sunset Coast Advantage,Sunset Complete PPO,PPO,,51.49,150,5900,3.0
+2026,FL,Polk,ACA Marketplace,Citrus Grove Health,Citrus Silver Standard,PPO,Silver,425.60,4850,9000,
+2026,FL,Polk,ACA Marketplace,Gulf Breeze Benefits,Gulf Gold Plus,HMO,Gold,546.39,1500,7450,
+2026,FL,Polk,ACA Marketplace,Oakleaf Medical,Oakleaf Bronze Basic,PPO,Bronze,347.27,6950,9300,
+2026,FL,Polk,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Value,PPO,Silver,431.76,4850,8950,
+2026,FL,Polk,Medicare Advantage,Bayou Star Medicare,Bayou Giveback HMO,HMO,,0.00,0,5900,4.0
+2026,FL,Polk,Medicare Advantage,Osprey Advantage,Osprey Giveback PPO,PPO,,0.00,150,4500,3.5
+2026,FL,Polk,Medicare Advantage,Osprey Advantage,Osprey Prime PPO,PPO,,37.42,0,3500,5.0
+2026,FL,Sarasota,ACA Marketplace,Citrus Grove Health,Citrus Gold Complete,EPO,Gold,684.99,1450,7250,
+2026,FL,Sarasota,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard,EPO,Silver,582.64,4950,9050,
+2026,FL,Sarasota,ACA Marketplace,Oakleaf Medical,Oakleaf Silver Standard EPO,EPO,Silver,584.15,4600,8550,
+2026,FL,Sarasota,ACA Marketplace,Sandhill Mutual,Sandhill Bronze Saver,EPO,Bronze,449.82,6950,8950,
+2026,FL,Sarasota,Medicare Advantage,Bayou Star Medicare,Bayou Complete HMO,HMO,,33.24,150,6700,3.5
+2026,FL,Sarasota,Medicare Advantage,Sunset Coast Advantage,Sunset Prime HMO,HMO,,0.00,250,5900,4.0
