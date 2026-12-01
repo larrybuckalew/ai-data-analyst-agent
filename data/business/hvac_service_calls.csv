@@ -1,0 +1,949 @@
+call_id,date,weekday,hour,channel,job_type,emergency,status,answered,job_completed,technician,duration_minutes,revenue_usd,service_area
+CL-1001,2026-09-07,Monday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,108,215.19,Plant City
+CL-1002,2026-09-07,Monday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,118,164.42,Riverview
+CL-1003,2026-09-07,Monday,7,web form,maintenance,no,job_completed,yes,yes,Tech B,74,125.35,Plant City
+CL-1004,2026-09-07,Monday,8,web form,install consult,no,answered_no_job,yes,no,Tech B,14,0.00,Brandon
+CL-1005,2026-09-07,Monday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,35,102.06,Tampa
+CL-1006,2026-09-07,Monday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,36,102.66,Riverview
+CL-1007,2026-09-07,Monday,9,phone,heating repair,no,job_completed,yes,yes,Tech B,111,237.68,Plant City
+CL-1008,2026-09-07,Monday,9,phone,AC repair,no,job_completed,yes,yes,Tech B,83,185.05,Riverview
+CL-1009,2026-09-07,Monday,9,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,47,88.17,Riverview
+CL-1010,2026-09-07,Monday,9,web form,install consult,no,answered_no_job,yes,no,Tech D,9,0.00,Valrico
+CL-1011,2026-09-07,Monday,10,web form,install consult,no,job_completed,yes,yes,Tech D,48,0.00,Plant City
+CL-1012,2026-09-07,Monday,10,web form,AC repair,no,job_completed,yes,yes,Tech A,123,177.75,Plant City
+CL-1013,2026-09-07,Monday,11,web form,heating repair,no,job_completed,yes,yes,Tech C,83,213.72,Valrico
+CL-1014,2026-09-07,Monday,11,phone,heating repair,no,job_completed,yes,yes,Tech D,85,245.86,Plant City
+CL-1015,2026-09-07,Monday,11,phone,maintenance,no,job_completed,yes,yes,Tech C,60,111.67,Brandon
+CL-1016,2026-09-07,Monday,12,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Brandon
+CL-1017,2026-09-07,Monday,12,phone,heating repair,no,job_completed,yes,yes,Tech C,128,248.93,Tampa
+CL-1018,2026-09-07,Monday,12,web form,maintenance,no,job_completed,yes,yes,Tech B,71,145.02,Riverview
+CL-1019,2026-09-07,Monday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,46,87.36,Tampa
+CL-1020,2026-09-07,Monday,13,web form,AC repair,no,answered_no_job,yes,no,Tech C,13,0.00,Valrico
+CL-1021,2026-09-07,Monday,13,phone,heating repair,no,job_completed,yes,yes,Tech B,124,220.51,Riverview
+CL-1022,2026-09-07,Monday,13,phone,heating repair,no,job_completed,yes,yes,Tech D,83,228.37,Brandon
+CL-1023,2026-09-07,Monday,14,web form,maintenance,no,answered_no_job,yes,no,Tech A,14,0.00,Brandon
+CL-1024,2026-09-07,Monday,15,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Plant City
+CL-1025,2026-09-07,Monday,16,web form,maintenance,no,job_completed,yes,yes,Tech B,55,147.77,Tampa
+CL-1026,2026-09-07,Monday,16,phone,maintenance,no,job_completed,yes,yes,Tech B,59,121.54,Riverview
+CL-1027,2026-09-07,Monday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,43,79.39,Brandon
+CL-1028,2026-09-07,Monday,17,phone,install consult,no,job_completed,yes,yes,Tech A,46,0.00,Brandon
+CL-1029,2026-09-07,Monday,17,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,33,94.99,Plant City
+CL-1030,2026-09-07,Monday,18,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1031,2026-09-07,Monday,18,phone,maintenance,yes,answered_no_job,yes,no,Tech A,12,0.00,Plant City
+CL-1032,2026-09-07,Monday,18,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Valrico
+CL-1033,2026-09-07,Monday,18,web form,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1034,2026-09-07,Monday,18,phone,AC repair,yes,job_completed,yes,yes,Tech B,80,252.32,Riverview
+CL-1035,2026-09-08,Tuesday,7,phone,heating repair,no,job_completed,yes,yes,Tech A,105,194.35,Plant City
+CL-1036,2026-09-08,Tuesday,8,web form,install consult,no,job_completed,yes,yes,Tech C,39,0.00,Tampa
+CL-1037,2026-09-08,Tuesday,9,phone,AC repair,no,job_completed,yes,yes,Tech A,106,184.23,Brandon
+CL-1038,2026-09-08,Tuesday,9,phone,AC repair,no,job_completed,yes,yes,Tech C,77,165.19,Tampa
+CL-1039,2026-09-08,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech D,51,126.99,Brandon
+CL-1040,2026-09-08,Tuesday,10,phone,AC repair,no,job_completed,yes,yes,Tech D,111,217.77,Brandon
+CL-1041,2026-09-08,Tuesday,10,phone,AC repair,no,job_completed,yes,yes,Tech C,89,188.26,Plant City
+CL-1042,2026-09-08,Tuesday,10,phone,maintenance,no,job_completed,yes,yes,Tech C,73,139.01,Plant City
+CL-1043,2026-09-08,Tuesday,10,web form,install consult,no,answered_no_job,yes,no,Tech B,18,0.00,Tampa
+CL-1044,2026-09-08,Tuesday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,123,204.95,Brandon
+CL-1045,2026-09-08,Tuesday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,106,218.84,Brandon
+CL-1046,2026-09-08,Tuesday,11,phone,maintenance,no,job_completed,yes,yes,Tech D,54,109.89,Brandon
+CL-1047,2026-09-08,Tuesday,11,phone,install consult,no,job_completed,yes,yes,Tech A,47,0.00,Plant City
+CL-1048,2026-09-08,Tuesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,35,77.04,Tampa
+CL-1049,2026-09-08,Tuesday,12,phone,heating repair,no,missed,no,no,,0,0.00,Plant City
+CL-1050,2026-09-08,Tuesday,12,phone,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1051,2026-09-08,Tuesday,13,web form,maintenance,no,job_completed,yes,yes,Tech A,66,118.17,Riverview
+CL-1052,2026-09-08,Tuesday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,31,91.73,Tampa
+CL-1053,2026-09-08,Tuesday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,42,97.59,Valrico
+CL-1054,2026-09-08,Tuesday,14,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,30,94.65,Tampa
+CL-1055,2026-09-08,Tuesday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,37,79.31,Plant City
+CL-1056,2026-09-08,Tuesday,15,phone,install consult,no,job_completed,yes,yes,Tech A,44,0.00,Tampa
+CL-1057,2026-09-08,Tuesday,15,phone,install consult,no,job_completed,yes,yes,Tech D,35,0.00,Valrico
+CL-1058,2026-09-08,Tuesday,15,phone,heating repair,no,job_completed,yes,yes,Tech B,124,191.49,Valrico
+CL-1059,2026-09-08,Tuesday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,42,80.46,Riverview
+CL-1060,2026-09-08,Tuesday,16,phone,AC repair,no,job_completed,yes,yes,Tech A,99,211.72,Brandon
+CL-1061,2026-09-08,Tuesday,17,web form,install consult,no,job_completed,yes,yes,Tech B,32,0.00,Valrico
+CL-1062,2026-09-08,Tuesday,17,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1063,2026-09-08,Tuesday,18,phone,install consult,yes,job_completed,yes,yes,Tech B,37,0.00,Valrico
+CL-1064,2026-09-08,Tuesday,18,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,45,90.48,Tampa
+CL-1065,2026-09-09,Wednesday,7,phone,install consult,no,job_completed,yes,yes,Tech B,49,0.00,Tampa
+CL-1066,2026-09-09,Wednesday,7,phone,maintenance,no,job_completed,yes,yes,Tech B,46,110.16,Riverview
+CL-1067,2026-09-09,Wednesday,9,phone,AC repair,no,job_completed,yes,yes,Tech B,111,203.34,Tampa
+CL-1068,2026-09-09,Wednesday,9,web form,heating repair,no,answered_no_job,yes,no,Tech B,14,0.00,Valrico
+CL-1069,2026-09-09,Wednesday,9,phone,install consult,no,job_completed,yes,yes,Tech C,51,0.00,Riverview
+CL-1070,2026-09-09,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,121,197.16,Valrico
+CL-1071,2026-09-09,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,124,221.26,Riverview
+CL-1072,2026-09-09,Wednesday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,37,94.21,Brandon
+CL-1073,2026-09-09,Wednesday,10,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Valrico
+CL-1074,2026-09-09,Wednesday,11,web form,heating repair,no,job_completed,yes,yes,Tech A,133,246.52,Brandon
+CL-1075,2026-09-09,Wednesday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,32,79.59,Brandon
+CL-1076,2026-09-09,Wednesday,11,phone,install consult,no,job_completed,yes,yes,Tech B,43,0.00,Plant City
+CL-1077,2026-09-09,Wednesday,11,phone,maintenance,no,job_completed,yes,yes,Tech A,68,115.58,Valrico
+CL-1078,2026-09-09,Wednesday,11,web form,maintenance,no,job_completed,yes,yes,Tech B,64,153.13,Brandon
+CL-1079,2026-09-09,Wednesday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,97,201.28,Valrico
+CL-1080,2026-09-09,Wednesday,12,phone,install consult,no,missed,no,no,,0,0.00,Riverview
+CL-1081,2026-09-09,Wednesday,13,phone,maintenance,no,job_completed,yes,yes,Tech A,44,111.47,Plant City
+CL-1082,2026-09-09,Wednesday,14,web form,install consult,no,job_completed,yes,yes,Tech A,43,0.00,Riverview
+CL-1083,2026-09-09,Wednesday,15,web form,heating repair,no,job_completed,yes,yes,Tech D,134,190.15,Riverview
+CL-1084,2026-09-09,Wednesday,15,phone,maintenance,no,job_completed,yes,yes,Tech D,57,138.06,Brandon
+CL-1085,2026-09-09,Wednesday,15,phone,AC repair,no,job_completed,yes,yes,Tech B,111,180.17,Brandon
+CL-1086,2026-09-09,Wednesday,15,phone,heating repair,no,job_completed,yes,yes,Tech A,134,248.18,Valrico
+CL-1087,2026-09-09,Wednesday,16,phone,install consult,no,job_completed,yes,yes,Tech B,42,0.00,Riverview
+CL-1088,2026-09-09,Wednesday,16,web form,AC repair,no,job_completed,yes,yes,Tech B,126,193.49,Plant City
+CL-1089,2026-09-09,Wednesday,16,phone,AC repair,no,job_completed,yes,yes,Tech B,93,200.63,Riverview
+CL-1090,2026-09-09,Wednesday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,38,92.02,Valrico
+CL-1091,2026-09-09,Wednesday,16,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1092,2026-09-09,Wednesday,17,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Plant City
+CL-1093,2026-09-09,Wednesday,18,phone,install consult,no,missed,no,no,,0,0.00,Riverview
+CL-1094,2026-09-09,Wednesday,18,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1095,2026-09-10,Thursday,7,phone,AC repair,no,job_completed,yes,yes,Tech A,93,212.71,Riverview
+CL-1096,2026-09-10,Thursday,7,web form,heating repair,no,job_completed,yes,yes,Tech B,108,207.90,Tampa
+CL-1097,2026-09-10,Thursday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,30,81.52,Riverview
+CL-1098,2026-09-10,Thursday,9,phone,AC repair,no,job_completed,yes,yes,Tech C,91,208.05,Riverview
+CL-1099,2026-09-10,Thursday,9,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech B,15,0.00,Plant City
+CL-1100,2026-09-10,Thursday,10,phone,maintenance,no,job_completed,yes,yes,Tech A,57,134.69,Riverview
+CL-1101,2026-09-10,Thursday,10,phone,AC repair,no,job_completed,yes,yes,Tech B,115,160.56,Valrico
+CL-1102,2026-09-10,Thursday,10,web form,maintenance,no,job_completed,yes,yes,Tech A,65,111.29,Plant City
+CL-1103,2026-09-10,Thursday,11,web form,heating repair,no,job_completed,yes,yes,Tech B,131,216.39,Tampa
+CL-1104,2026-09-10,Thursday,11,web form,maintenance,no,job_completed,yes,yes,Tech A,44,122.25,Valrico
+CL-1105,2026-09-10,Thursday,12,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Plant City
+CL-1106,2026-09-10,Thursday,13,phone,AC repair,no,job_completed,yes,yes,Tech A,96,172.03,Tampa
+CL-1107,2026-09-10,Thursday,14,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1108,2026-09-10,Thursday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,35,99.21,Tampa
+CL-1109,2026-09-10,Thursday,15,phone,AC repair,no,missed,no,no,,0,0.00,Plant City
+CL-1110,2026-09-10,Thursday,15,phone,maintenance,no,job_completed,yes,yes,Tech C,64,131.07,Riverview
+CL-1111,2026-09-10,Thursday,16,web form,maintenance,no,answered_no_job,yes,no,Tech C,12,0.00,Riverview
+CL-1112,2026-09-10,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech C,48,0.00,Valrico
+CL-1113,2026-09-10,Thursday,17,phone,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1114,2026-09-10,Thursday,17,phone,AC repair,no,job_completed,yes,yes,Tech A,113,204.92,Riverview
+CL-1115,2026-09-10,Thursday,18,phone,maintenance,no,job_completed,yes,yes,Tech A,47,139.55,Plant City
+CL-1116,2026-09-10,Thursday,18,web form,maintenance,no,job_completed,yes,yes,Tech A,52,129.71,Tampa
+CL-1117,2026-09-10,Thursday,18,phone,AC repair,yes,job_completed,yes,yes,Tech B,79,260.99,Riverview
+CL-1118,2026-09-11,Friday,7,phone,install consult,no,job_completed,yes,yes,Tech B,42,0.00,Tampa
+CL-1119,2026-09-11,Friday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,91,221.28,Valrico
+CL-1120,2026-09-11,Friday,9,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,31,92.36,Valrico
+CL-1121,2026-09-11,Friday,9,phone,heating repair,no,job_completed,yes,yes,Tech B,82,215.89,Brandon
+CL-1122,2026-09-11,Friday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,40,106.39,Tampa
+CL-1123,2026-09-11,Friday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,35,84.93,Valrico
+CL-1124,2026-09-11,Friday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,36,88.77,Plant City
+CL-1125,2026-09-11,Friday,10,phone,install consult,no,job_completed,yes,yes,Tech B,32,0.00,Brandon
+CL-1126,2026-09-11,Friday,11,phone,maintenance,no,job_completed,yes,yes,Tech A,44,118.21,Tampa
+CL-1127,2026-09-11,Friday,11,web form,AC repair,no,job_completed,yes,yes,Tech A,102,179.72,Brandon
+CL-1128,2026-09-11,Friday,12,phone,AC repair,no,answered_no_job,yes,no,Tech B,8,0.00,Riverview
+CL-1129,2026-09-11,Friday,12,web form,AC repair,no,job_completed,yes,yes,Tech C,85,210.78,Valrico
+CL-1130,2026-09-11,Friday,13,phone,maintenance,no,job_completed,yes,yes,Tech D,71,152.57,Tampa
+CL-1131,2026-09-11,Friday,14,web form,heating repair,no,missed,no,no,,0,0.00,Tampa
+CL-1132,2026-09-11,Friday,14,web form,AC repair,no,job_completed,yes,yes,Tech A,81,180.01,Brandon
+CL-1133,2026-09-11,Friday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,46,79.04,Plant City
+CL-1134,2026-09-11,Friday,15,phone,install consult,no,job_completed,yes,yes,Tech B,49,0.00,Tampa
+CL-1135,2026-09-11,Friday,15,phone,AC repair,no,job_completed,yes,yes,Tech C,92,197.25,Plant City
+CL-1136,2026-09-11,Friday,16,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,39,76.71,Valrico
+CL-1137,2026-09-11,Friday,16,phone,install consult,no,job_completed,yes,yes,Tech B,48,0.00,Valrico
+CL-1138,2026-09-11,Friday,16,phone,install consult,no,job_completed,yes,yes,Tech A,51,0.00,Brandon
+CL-1139,2026-09-11,Friday,17,web form,AC repair,no,missed,no,no,,0,0.00,Riverview
+CL-1140,2026-09-11,Friday,18,web form,filter / diagnostic,no,answered_no_job,yes,no,Tech B,12,0.00,Plant City
+CL-1141,2026-09-12,Saturday,7,web form,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1142,2026-09-12,Saturday,8,phone,heating repair,no,answered_no_job,yes,no,Tech A,12,0.00,Valrico
+CL-1143,2026-09-12,Saturday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,34,79.27,Valrico
+CL-1144,2026-09-12,Saturday,9,web form,maintenance,no,job_completed,yes,yes,Tech C,49,113.17,Tampa
+CL-1145,2026-09-12,Saturday,9,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,33,94.88,Brandon
+CL-1146,2026-09-12,Saturday,9,phone,AC repair,no,job_completed,yes,yes,Tech D,79,208.68,Brandon
+CL-1147,2026-09-12,Saturday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,44,99.21,Plant City
+CL-1148,2026-09-12,Saturday,9,phone,heating repair,no,job_completed,yes,yes,Tech C,97,182.25,Plant City
+CL-1149,2026-09-12,Saturday,10,web form,AC repair,no,answered_no_job,yes,no,Tech D,19,0.00,Riverview
+CL-1150,2026-09-12,Saturday,11,phone,AC repair,no,missed,no,no,,0,0.00,Riverview
+CL-1151,2026-09-12,Saturday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,97,189.58,Tampa
+CL-1152,2026-09-12,Saturday,12,phone,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1153,2026-09-12,Saturday,13,phone,install consult,no,job_completed,yes,yes,Tech B,44,0.00,Valrico
+CL-1154,2026-09-12,Saturday,14,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,29,101.32,Plant City
+CL-1155,2026-09-12,Saturday,16,web form,maintenance,no,job_completed,yes,yes,Tech B,47,121.03,Valrico
+CL-1156,2026-09-12,Saturday,16,phone,maintenance,no,job_completed,yes,yes,Tech C,71,131.04,Plant City
+CL-1157,2026-09-12,Saturday,16,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech A,14,0.00,Riverview
+CL-1158,2026-09-14,Monday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,126,165.25,Riverview
+CL-1159,2026-09-14,Monday,7,phone,install consult,no,job_completed,yes,yes,Tech A,52,0.00,Valrico
+CL-1160,2026-09-14,Monday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,124,199.61,Valrico
+CL-1161,2026-09-14,Monday,8,web form,install consult,no,answered_no_job,yes,no,Tech C,13,0.00,Valrico
+CL-1162,2026-09-14,Monday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,41,86.80,Riverview
+CL-1163,2026-09-14,Monday,9,web form,install consult,no,job_completed,yes,yes,Tech C,44,0.00,Plant City
+CL-1164,2026-09-14,Monday,9,web form,AC repair,no,job_completed,yes,yes,Tech D,117,214.68,Tampa
+CL-1165,2026-09-14,Monday,9,phone,AC repair,no,job_completed,yes,yes,Tech A,100,213.43,Tampa
+CL-1166,2026-09-14,Monday,10,web form,maintenance,no,job_completed,yes,yes,Tech B,52,138.79,Tampa
+CL-1167,2026-09-14,Monday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,45,81.03,Plant City
+CL-1168,2026-09-14,Monday,10,phone,install consult,no,job_completed,yes,yes,Tech D,50,0.00,Tampa
+CL-1169,2026-09-14,Monday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,42,94.24,Valrico
+CL-1170,2026-09-14,Monday,12,phone,maintenance,no,job_completed,yes,yes,Tech B,69,146.10,Brandon
+CL-1171,2026-09-14,Monday,12,phone,maintenance,no,answered_no_job,yes,no,Tech C,10,0.00,Valrico
+CL-1172,2026-09-14,Monday,12,phone,heating repair,no,job_completed,yes,yes,Tech C,95,181.65,Tampa
+CL-1173,2026-09-14,Monday,13,phone,heating repair,no,job_completed,yes,yes,Tech D,121,237.99,Riverview
+CL-1174,2026-09-14,Monday,14,phone,install consult,no,answered_no_job,yes,no,Tech B,8,0.00,Valrico
+CL-1175,2026-09-14,Monday,15,phone,install consult,no,job_completed,yes,yes,Tech B,46,0.00,Riverview
+CL-1176,2026-09-14,Monday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,29,106.63,Valrico
+CL-1177,2026-09-14,Monday,15,phone,maintenance,no,job_completed,yes,yes,Tech A,55,113.84,Tampa
+CL-1178,2026-09-14,Monday,15,phone,AC repair,no,missed,no,no,,0,0.00,Valrico
+CL-1179,2026-09-14,Monday,16,phone,AC repair,no,answered_no_job,yes,no,Tech A,8,0.00,Riverview
+CL-1180,2026-09-14,Monday,17,phone,maintenance,no,job_completed,yes,yes,Tech A,57,111.40,Valrico
+CL-1181,2026-09-14,Monday,17,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,29,97.28,Tampa
+CL-1182,2026-09-14,Monday,18,phone,install consult,no,job_completed,yes,yes,Tech A,36,0.00,Tampa
+CL-1183,2026-09-15,Tuesday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,96,177.28,Riverview
+CL-1184,2026-09-15,Tuesday,7,phone,install consult,no,job_completed,yes,yes,Tech A,45,0.00,Brandon
+CL-1185,2026-09-15,Tuesday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,83,163.31,Tampa
+CL-1186,2026-09-15,Tuesday,8,phone,heating repair,no,job_completed,yes,yes,Tech A,119,191.24,Plant City
+CL-1187,2026-09-15,Tuesday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,86,215.31,Riverview
+CL-1188,2026-09-15,Tuesday,9,phone,install consult,no,job_completed,yes,yes,Tech A,49,0.00,Riverview
+CL-1189,2026-09-15,Tuesday,9,phone,heating repair,no,job_completed,yes,yes,Tech C,94,203.55,Riverview
+CL-1190,2026-09-15,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech B,59,114.00,Plant City
+CL-1191,2026-09-15,Tuesday,10,phone,install consult,no,job_completed,yes,yes,Tech D,37,0.00,Riverview
+CL-1192,2026-09-15,Tuesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,124,189.63,Tampa
+CL-1193,2026-09-15,Tuesday,11,web form,install consult,no,job_completed,yes,yes,Tech B,48,0.00,Brandon
+CL-1194,2026-09-15,Tuesday,12,phone,heating repair,no,job_completed,yes,yes,Tech C,128,180.36,Tampa
+CL-1195,2026-09-15,Tuesday,12,phone,AC repair,no,job_completed,yes,yes,Tech B,111,190.98,Valrico
+CL-1196,2026-09-15,Tuesday,13,phone,AC repair,no,job_completed,yes,yes,Tech B,115,172.36,Brandon
+CL-1197,2026-09-15,Tuesday,13,phone,install consult,no,job_completed,yes,yes,Tech D,52,0.00,Riverview
+CL-1198,2026-09-15,Tuesday,14,phone,AC repair,no,job_completed,yes,yes,Tech D,111,165.90,Brandon
+CL-1199,2026-09-15,Tuesday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,36,88.16,Brandon
+CL-1200,2026-09-15,Tuesday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,31,103.73,Riverview
+CL-1201,2026-09-15,Tuesday,15,phone,heating repair,no,job_completed,yes,yes,Tech B,81,241.70,Tampa
+CL-1202,2026-09-15,Tuesday,15,web form,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1203,2026-09-15,Tuesday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,130,231.76,Tampa
+CL-1204,2026-09-15,Tuesday,16,phone,install consult,no,job_completed,yes,yes,Tech B,33,0.00,Tampa
+CL-1205,2026-09-15,Tuesday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,28,106.20,Valrico
+CL-1206,2026-09-15,Tuesday,16,phone,heating repair,no,answered_no_job,yes,no,Tech C,10,0.00,Brandon
+CL-1207,2026-09-15,Tuesday,17,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1208,2026-09-15,Tuesday,17,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1209,2026-09-15,Tuesday,18,web form,maintenance,no,job_completed,yes,yes,Tech A,48,148.52,Tampa
+CL-1210,2026-09-15,Tuesday,18,phone,install consult,no,job_completed,yes,yes,Tech A,34,0.00,Plant City
+CL-1211,2026-09-16,Wednesday,7,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,33,87.97,Valrico
+CL-1212,2026-09-16,Wednesday,7,phone,install consult,no,job_completed,yes,yes,Tech A,39,0.00,Brandon
+CL-1213,2026-09-16,Wednesday,7,web form,heating repair,no,job_completed,yes,yes,Tech A,114,244.73,Valrico
+CL-1214,2026-09-16,Wednesday,8,web form,heating repair,no,job_completed,yes,yes,Tech C,125,181.40,Tampa
+CL-1215,2026-09-16,Wednesday,9,phone,install consult,no,job_completed,yes,yes,Tech D,40,0.00,Plant City
+CL-1216,2026-09-16,Wednesday,9,phone,install consult,no,job_completed,yes,yes,Tech D,37,0.00,Riverview
+CL-1217,2026-09-16,Wednesday,9,phone,heating repair,no,job_completed,yes,yes,Tech D,121,179.25,Valrico
+CL-1218,2026-09-16,Wednesday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,44,101.06,Tampa
+CL-1219,2026-09-16,Wednesday,10,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,30,102.27,Tampa
+CL-1220,2026-09-16,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech D,99,247.84,Plant City
+CL-1221,2026-09-16,Wednesday,10,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1222,2026-09-16,Wednesday,11,web form,maintenance,no,job_completed,yes,yes,Tech D,62,111.18,Plant City
+CL-1223,2026-09-16,Wednesday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,28,79.15,Tampa
+CL-1224,2026-09-16,Wednesday,13,web form,maintenance,no,job_completed,yes,yes,Tech A,44,148.15,Plant City
+CL-1225,2026-09-16,Wednesday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,47,85.38,Riverview
+CL-1226,2026-09-16,Wednesday,13,web form,maintenance,no,job_completed,yes,yes,Tech D,45,121.68,Valrico
+CL-1227,2026-09-16,Wednesday,13,web form,heating repair,no,job_completed,yes,yes,Tech D,91,190.67,Riverview
+CL-1228,2026-09-16,Wednesday,14,phone,maintenance,no,answered_no_job,yes,no,Tech C,9,0.00,Valrico
+CL-1229,2026-09-16,Wednesday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,30,87.93,Tampa
+CL-1230,2026-09-16,Wednesday,15,phone,maintenance,no,missed,no,no,,0,0.00,Brandon
+CL-1231,2026-09-16,Wednesday,16,web form,heating repair,no,missed,no,no,,0,0.00,Plant City
+CL-1232,2026-09-16,Wednesday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,36,103.00,Plant City
+CL-1233,2026-09-16,Wednesday,16,phone,AC repair,no,job_completed,yes,yes,Tech B,114,193.86,Valrico
+CL-1234,2026-09-16,Wednesday,17,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,33,77.40,Valrico
+CL-1235,2026-09-17,Thursday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,97,194.46,Riverview
+CL-1236,2026-09-17,Thursday,8,phone,install consult,no,job_completed,yes,yes,Tech B,33,0.00,Plant City
+CL-1237,2026-09-17,Thursday,8,phone,install consult,no,job_completed,yes,yes,Tech B,44,0.00,Valrico
+CL-1238,2026-09-17,Thursday,9,phone,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1239,2026-09-17,Thursday,9,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech B,8,0.00,Tampa
+CL-1240,2026-09-17,Thursday,9,web form,install consult,no,job_completed,yes,yes,Tech B,47,0.00,Plant City
+CL-1241,2026-09-17,Thursday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,28,104.28,Plant City
+CL-1242,2026-09-17,Thursday,11,web form,install consult,no,job_completed,yes,yes,Tech C,52,0.00,Tampa
+CL-1243,2026-09-17,Thursday,11,phone,install consult,no,job_completed,yes,yes,Tech B,46,0.00,Tampa
+CL-1244,2026-09-17,Thursday,12,phone,install consult,no,job_completed,yes,yes,Tech C,32,0.00,Tampa
+CL-1245,2026-09-17,Thursday,13,phone,AC repair,no,job_completed,yes,yes,Tech A,89,196.34,Brandon
+CL-1246,2026-09-17,Thursday,14,phone,maintenance,no,job_completed,yes,yes,Tech D,61,126.92,Tampa
+CL-1247,2026-09-17,Thursday,15,phone,maintenance,no,job_completed,yes,yes,Tech A,71,123.35,Plant City
+CL-1248,2026-09-17,Thursday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,35,98.47,Brandon
+CL-1249,2026-09-17,Thursday,16,web form,maintenance,no,job_completed,yes,yes,Tech A,67,124.24,Brandon
+CL-1250,2026-09-17,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech B,42,0.00,Riverview
+CL-1251,2026-09-17,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech C,46,0.00,Valrico
+CL-1252,2026-09-17,Thursday,17,web form,AC repair,no,job_completed,yes,yes,Tech B,90,159.08,Riverview
+CL-1253,2026-09-17,Thursday,18,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Plant City
+CL-1254,2026-09-18,Friday,7,phone,install consult,no,answered_no_job,yes,no,Tech A,13,0.00,Valrico
+CL-1255,2026-09-18,Friday,7,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1256,2026-09-18,Friday,8,phone,AC repair,no,job_completed,yes,yes,Tech B,106,169.45,Riverview
+CL-1257,2026-09-18,Friday,8,web form,AC repair,no,job_completed,yes,yes,Tech B,124,204.48,Riverview
+CL-1258,2026-09-18,Friday,10,phone,install consult,no,job_completed,yes,yes,Tech B,33,0.00,Brandon
+CL-1259,2026-09-18,Friday,10,phone,install consult,no,job_completed,yes,yes,Tech A,53,0.00,Valrico
+CL-1260,2026-09-18,Friday,11,phone,heating repair,no,job_completed,yes,yes,Tech D,100,239.56,Plant City
+CL-1261,2026-09-18,Friday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,112,187.32,Riverview
+CL-1262,2026-09-18,Friday,11,phone,heating repair,no,answered_no_job,yes,no,Tech C,12,0.00,Riverview
+CL-1263,2026-09-18,Friday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,34,91.04,Brandon
+CL-1264,2026-09-18,Friday,12,web form,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1265,2026-09-18,Friday,13,phone,maintenance,no,job_completed,yes,yes,Tech B,68,122.22,Tampa
+CL-1266,2026-09-18,Friday,14,web form,heating repair,no,job_completed,yes,yes,Tech C,83,188.63,Valrico
+CL-1267,2026-09-18,Friday,14,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Riverview
+CL-1268,2026-09-18,Friday,15,phone,install consult,no,job_completed,yes,yes,Tech A,44,0.00,Riverview
+CL-1269,2026-09-18,Friday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,42,94.69,Riverview
+CL-1270,2026-09-18,Friday,15,phone,heating repair,no,job_completed,yes,yes,Tech C,122,199.12,Valrico
+CL-1271,2026-09-18,Friday,16,phone,AC repair,no,job_completed,yes,yes,Tech B,109,170.73,Riverview
+CL-1272,2026-09-18,Friday,16,phone,install consult,no,job_completed,yes,yes,Tech A,42,0.00,Tampa
+CL-1273,2026-09-18,Friday,17,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,31,79.23,Valrico
+CL-1274,2026-09-18,Friday,17,phone,AC repair,no,job_completed,yes,yes,Tech A,97,194.25,Valrico
+CL-1275,2026-09-18,Friday,17,phone,maintenance,no,job_completed,yes,yes,Tech A,49,147.11,Plant City
+CL-1276,2026-09-18,Friday,18,phone,install consult,no,missed,no,no,,0,0.00,Riverview
+CL-1277,2026-09-18,Friday,18,phone,install consult,no,missed,no,no,,0,0.00,Plant City
+CL-1278,2026-09-18,Friday,18,phone,maintenance,no,job_completed,yes,yes,Tech A,54,153.78,Valrico
+CL-1279,2026-09-19,Saturday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,122,201.36,Riverview
+CL-1280,2026-09-19,Saturday,8,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,32,86.22,Brandon
+CL-1281,2026-09-19,Saturday,9,web form,install consult,no,job_completed,yes,yes,Tech C,40,0.00,Tampa
+CL-1282,2026-09-19,Saturday,9,phone,AC repair,no,job_completed,yes,yes,Tech A,87,198.06,Riverview
+CL-1283,2026-09-19,Saturday,10,phone,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1284,2026-09-19,Saturday,10,phone,heating repair,no,job_completed,yes,yes,Tech C,91,230.10,Tampa
+CL-1285,2026-09-19,Saturday,10,phone,maintenance,no,job_completed,yes,yes,Tech A,51,142.06,Brandon
+CL-1286,2026-09-19,Saturday,11,phone,install consult,no,job_completed,yes,yes,Tech D,49,0.00,Plant City
+CL-1287,2026-09-19,Saturday,11,phone,heating repair,no,job_completed,yes,yes,Tech B,98,195.65,Valrico
+CL-1288,2026-09-19,Saturday,11,phone,install consult,no,job_completed,yes,yes,Tech C,53,0.00,Plant City
+CL-1289,2026-09-19,Saturday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,46,94.24,Riverview
+CL-1290,2026-09-19,Saturday,12,web form,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1291,2026-09-19,Saturday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,32,76.00,Riverview
+CL-1292,2026-09-19,Saturday,13,phone,heating repair,no,answered_no_job,yes,no,Tech A,16,0.00,Riverview
+CL-1293,2026-09-19,Saturday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,43,97.79,Brandon
+CL-1294,2026-09-19,Saturday,16,web form,heating repair,no,job_completed,yes,yes,Tech C,111,215.30,Brandon
+CL-1295,2026-09-19,Saturday,16,web form,maintenance,no,job_completed,yes,yes,Tech A,52,122.01,Valrico
+CL-1296,2026-09-19,Saturday,17,web form,AC repair,no,answered_no_job,yes,no,Tech A,11,0.00,Brandon
+CL-1297,2026-09-19,Saturday,17,phone,install consult,no,job_completed,yes,yes,Tech B,53,0.00,Tampa
+CL-1298,2026-09-21,Monday,7,web form,heating repair,no,job_completed,yes,yes,Tech A,133,204.87,Tampa
+CL-1299,2026-09-21,Monday,8,phone,AC repair,no,job_completed,yes,yes,Tech C,94,190.16,Plant City
+CL-1300,2026-09-21,Monday,8,web form,maintenance,no,job_completed,yes,yes,Tech B,73,142.83,Tampa
+CL-1301,2026-09-21,Monday,8,phone,maintenance,no,job_completed,yes,yes,Tech B,59,129.89,Tampa
+CL-1302,2026-09-21,Monday,9,phone,heating repair,no,job_completed,yes,yes,Tech D,104,198.21,Riverview
+CL-1303,2026-09-21,Monday,9,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,36,104.42,Tampa
+CL-1304,2026-09-21,Monday,10,web form,install consult,no,job_completed,yes,yes,Tech D,38,0.00,Tampa
+CL-1305,2026-09-21,Monday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,33,89.32,Tampa
+CL-1306,2026-09-21,Monday,10,web form,install consult,no,job_completed,yes,yes,Tech B,36,0.00,Valrico
+CL-1307,2026-09-21,Monday,10,phone,maintenance,no,job_completed,yes,yes,Tech B,64,139.85,Valrico
+CL-1308,2026-09-21,Monday,11,web form,AC repair,no,job_completed,yes,yes,Tech A,88,210.28,Plant City
+CL-1309,2026-09-21,Monday,11,phone,AC repair,no,job_completed,yes,yes,Tech C,114,157.74,Valrico
+CL-1310,2026-09-21,Monday,11,phone,AC repair,no,job_completed,yes,yes,Tech C,77,189.88,Brandon
+CL-1311,2026-09-21,Monday,12,phone,AC repair,no,job_completed,yes,yes,Tech A,101,184.43,Riverview
+CL-1312,2026-09-21,Monday,12,phone,install consult,no,job_completed,yes,yes,Tech B,53,0.00,Tampa
+CL-1313,2026-09-21,Monday,14,phone,heating repair,no,job_completed,yes,yes,Tech A,84,182.30,Riverview
+CL-1314,2026-09-21,Monday,14,web form,maintenance,no,job_completed,yes,yes,Tech D,56,130.52,Riverview
+CL-1315,2026-09-21,Monday,14,phone,AC repair,no,job_completed,yes,yes,Tech B,101,195.68,Riverview
+CL-1316,2026-09-21,Monday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,28,106.59,Plant City
+CL-1317,2026-09-21,Monday,15,phone,heating repair,no,job_completed,yes,yes,Tech C,88,206.08,Plant City
+CL-1318,2026-09-21,Monday,15,web form,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1319,2026-09-21,Monday,16,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,45,102.06,Plant City
+CL-1320,2026-09-21,Monday,16,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,28,86.82,Valrico
+CL-1321,2026-09-21,Monday,16,web form,maintenance,no,job_completed,yes,yes,Tech B,56,114.15,Brandon
+CL-1322,2026-09-21,Monday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,118,204.09,Riverview
+CL-1323,2026-09-21,Monday,17,phone,heating repair,no,job_completed,yes,yes,Tech B,82,213.84,Riverview
+CL-1324,2026-09-21,Monday,17,phone,maintenance,no,missed,no,no,,0,0.00,Valrico
+CL-1325,2026-09-21,Monday,17,phone,AC repair,no,job_completed,yes,yes,Tech B,104,159.01,Valrico
+CL-1326,2026-09-21,Monday,17,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,40,96.24,Brandon
+CL-1327,2026-09-21,Monday,18,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1328,2026-09-21,Monday,18,phone,AC repair,no,job_completed,yes,yes,Tech A,78,184.62,Brandon
+CL-1329,2026-09-22,Tuesday,8,web form,AC repair,no,job_completed,yes,yes,Tech B,107,192.51,Plant City
+CL-1330,2026-09-22,Tuesday,9,phone,heating repair,no,job_completed,yes,yes,Tech A,80,184.20,Brandon
+CL-1331,2026-09-22,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech A,55,132.82,Valrico
+CL-1332,2026-09-22,Tuesday,9,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Riverview
+CL-1333,2026-09-22,Tuesday,10,phone,install consult,no,job_completed,yes,yes,Tech A,42,0.00,Tampa
+CL-1334,2026-09-22,Tuesday,10,phone,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1335,2026-09-22,Tuesday,10,phone,maintenance,no,answered_no_job,yes,no,Tech B,19,0.00,Riverview
+CL-1336,2026-09-22,Tuesday,11,web form,heating repair,no,answered_no_job,yes,no,Tech D,18,0.00,Brandon
+CL-1337,2026-09-22,Tuesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,45,101.60,Valrico
+CL-1338,2026-09-22,Tuesday,12,phone,maintenance,no,job_completed,yes,yes,Tech C,56,151.52,Valrico
+CL-1339,2026-09-22,Tuesday,12,phone,install consult,no,job_completed,yes,yes,Tech A,40,0.00,Tampa
+CL-1340,2026-09-22,Tuesday,12,web form,AC repair,no,job_completed,yes,yes,Tech B,112,197.82,Tampa
+CL-1341,2026-09-22,Tuesday,13,phone,install consult,no,job_completed,yes,yes,Tech B,50,0.00,Valrico
+CL-1342,2026-09-22,Tuesday,13,web form,AC repair,no,job_completed,yes,yes,Tech C,78,205.64,Valrico
+CL-1343,2026-09-22,Tuesday,14,phone,AC repair,no,job_completed,yes,yes,Tech B,94,215.01,Plant City
+CL-1344,2026-09-22,Tuesday,14,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech D,11,0.00,Tampa
+CL-1345,2026-09-22,Tuesday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,30,83.26,Brandon
+CL-1346,2026-09-22,Tuesday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,28,85.88,Plant City
+CL-1347,2026-09-22,Tuesday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,31,84.50,Brandon
+CL-1348,2026-09-22,Tuesday,16,phone,maintenance,no,job_completed,yes,yes,Tech A,58,130.99,Plant City
+CL-1349,2026-09-22,Tuesday,16,web form,maintenance,no,job_completed,yes,yes,Tech C,57,145.18,Tampa
+CL-1350,2026-09-22,Tuesday,16,phone,install consult,no,job_completed,yes,yes,Tech A,39,0.00,Tampa
+CL-1351,2026-09-22,Tuesday,16,phone,AC repair,no,job_completed,yes,yes,Tech C,83,188.74,Valrico
+CL-1352,2026-09-22,Tuesday,16,web form,install consult,no,missed,no,no,,0,0.00,Riverview
+CL-1353,2026-09-22,Tuesday,17,web form,AC repair,yes,job_completed,yes,yes,Tech A,116,238.78,Plant City
+CL-1354,2026-09-22,Tuesday,17,phone,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1355,2026-09-22,Tuesday,17,phone,heating repair,yes,job_completed,yes,yes,Tech A,81,273.67,Brandon
+CL-1356,2026-09-22,Tuesday,18,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,45,102.21,Tampa
+CL-1357,2026-09-22,Tuesday,18,phone,install consult,no,missed,no,no,,0,0.00,Plant City
+CL-1358,2026-09-22,Tuesday,18,phone,maintenance,yes,job_completed,yes,yes,Tech B,67,222.96,Plant City
+CL-1359,2026-09-22,Tuesday,18,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1360,2026-09-23,Wednesday,8,phone,install consult,no,job_completed,yes,yes,Tech B,46,0.00,Brandon
+CL-1361,2026-09-23,Wednesday,9,web form,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1362,2026-09-23,Wednesday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,57,131.05,Brandon
+CL-1363,2026-09-23,Wednesday,9,phone,heating repair,no,job_completed,yes,yes,Tech A,118,228.48,Tampa
+CL-1364,2026-09-23,Wednesday,9,phone,heating repair,no,missed,no,no,,0,0.00,Brandon
+CL-1365,2026-09-23,Wednesday,10,phone,AC repair,no,missed,no,no,,0,0.00,Tampa
+CL-1366,2026-09-23,Wednesday,10,phone,maintenance,no,job_completed,yes,yes,Tech A,70,148.70,Riverview
+CL-1367,2026-09-23,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech C,87,212.92,Plant City
+CL-1368,2026-09-23,Wednesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,43,95.99,Plant City
+CL-1369,2026-09-23,Wednesday,11,phone,AC repair,no,job_completed,yes,yes,Tech C,98,203.87,Plant City
+CL-1370,2026-09-23,Wednesday,11,web form,heating repair,no,job_completed,yes,yes,Tech D,101,224.99,Tampa
+CL-1371,2026-09-23,Wednesday,12,web form,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1372,2026-09-23,Wednesday,12,phone,heating repair,no,job_completed,yes,yes,Tech B,111,230.07,Riverview
+CL-1373,2026-09-23,Wednesday,13,phone,maintenance,no,answered_no_job,yes,no,Tech D,8,0.00,Valrico
+CL-1374,2026-09-23,Wednesday,14,phone,install consult,no,job_completed,yes,yes,Tech A,33,0.00,Plant City
+CL-1375,2026-09-23,Wednesday,15,phone,install consult,no,job_completed,yes,yes,Tech D,45,0.00,Tampa
+CL-1376,2026-09-23,Wednesday,15,phone,heating repair,no,job_completed,yes,yes,Tech A,95,222.02,Tampa
+CL-1377,2026-09-23,Wednesday,15,phone,maintenance,no,job_completed,yes,yes,Tech A,56,124.99,Brandon
+CL-1378,2026-09-23,Wednesday,16,phone,AC repair,no,job_completed,yes,yes,Tech C,83,163.74,Plant City
+CL-1379,2026-09-23,Wednesday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,83,224.22,Valrico
+CL-1380,2026-09-23,Wednesday,16,web form,install consult,no,job_completed,yes,yes,Tech B,41,0.00,Brandon
+CL-1381,2026-09-23,Wednesday,16,web form,AC repair,no,job_completed,yes,yes,Tech A,123,184.98,Riverview
+CL-1382,2026-09-23,Wednesday,16,phone,install consult,no,answered_no_job,yes,no,Tech B,16,0.00,Tampa
+CL-1383,2026-09-23,Wednesday,17,web form,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1384,2026-09-23,Wednesday,17,phone,heating repair,no,missed,no,no,,0,0.00,Brandon
+CL-1385,2026-09-23,Wednesday,18,web form,heating repair,no,job_completed,yes,yes,Tech A,91,232.88,Valrico
+CL-1386,2026-09-23,Wednesday,18,phone,install consult,no,job_completed,yes,yes,Tech B,50,0.00,Brandon
+CL-1387,2026-09-24,Thursday,7,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,32,96.81,Riverview
+CL-1388,2026-09-24,Thursday,7,phone,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1389,2026-09-24,Thursday,8,phone,AC repair,no,job_completed,yes,yes,Tech B,103,174.60,Brandon
+CL-1390,2026-09-24,Thursday,8,phone,install consult,no,job_completed,yes,yes,Tech C,44,0.00,Brandon
+CL-1391,2026-09-24,Thursday,8,phone,heating repair,no,job_completed,yes,yes,Tech B,82,194.28,Tampa
+CL-1392,2026-09-24,Thursday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,120,186.70,Riverview
+CL-1393,2026-09-24,Thursday,9,phone,heating repair,no,answered_no_job,yes,no,Tech B,11,0.00,Plant City
+CL-1394,2026-09-24,Thursday,9,phone,install consult,no,job_completed,yes,yes,Tech A,52,0.00,Valrico
+CL-1395,2026-09-24,Thursday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,37,102.33,Brandon
+CL-1396,2026-09-24,Thursday,10,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,43,88.50,Riverview
+CL-1397,2026-09-24,Thursday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,45,99.57,Valrico
+CL-1398,2026-09-24,Thursday,10,phone,install consult,no,job_completed,yes,yes,Tech D,49,0.00,Riverview
+CL-1399,2026-09-24,Thursday,11,phone,AC repair,no,answered_no_job,yes,no,Tech D,11,0.00,Valrico
+CL-1400,2026-09-24,Thursday,11,phone,install consult,no,job_completed,yes,yes,Tech A,50,0.00,Brandon
+CL-1401,2026-09-24,Thursday,11,phone,heating repair,no,missed,no,no,,0,0.00,Tampa
+CL-1402,2026-09-24,Thursday,12,phone,AC repair,no,job_completed,yes,yes,Tech C,76,164.02,Valrico
+CL-1403,2026-09-24,Thursday,13,phone,AC repair,no,job_completed,yes,yes,Tech A,107,215.61,Valrico
+CL-1404,2026-09-24,Thursday,13,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech D,8,0.00,Valrico
+CL-1405,2026-09-24,Thursday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,45,90.78,Riverview
+CL-1406,2026-09-24,Thursday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,44,79.02,Tampa
+CL-1407,2026-09-24,Thursday,15,phone,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1408,2026-09-24,Thursday,15,phone,maintenance,no,answered_no_job,yes,no,Tech C,9,0.00,Valrico
+CL-1409,2026-09-24,Thursday,15,phone,install consult,no,job_completed,yes,yes,Tech B,32,0.00,Valrico
+CL-1410,2026-09-24,Thursday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,84,224.74,Valrico
+CL-1411,2026-09-24,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech C,45,0.00,Plant City
+CL-1412,2026-09-24,Thursday,16,phone,install consult,no,answered_no_job,yes,no,Tech B,17,0.00,Plant City
+CL-1413,2026-09-24,Thursday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,84,197.55,Plant City
+CL-1414,2026-09-24,Thursday,18,phone,AC repair,no,missed,no,no,,0,0.00,Plant City
+CL-1415,2026-09-24,Thursday,18,phone,AC repair,no,job_completed,yes,yes,Tech B,77,163.21,Riverview
+CL-1416,2026-09-24,Thursday,18,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,33,106.24,Plant City
+CL-1417,2026-09-25,Friday,7,phone,AC repair,no,job_completed,yes,yes,Tech A,127,187.15,Brandon
+CL-1418,2026-09-25,Friday,8,phone,maintenance,no,job_completed,yes,yes,Tech B,62,127.99,Valrico
+CL-1419,2026-09-25,Friday,8,phone,AC repair,no,missed,no,no,,0,0.00,Plant City
+CL-1420,2026-09-25,Friday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,115,169.01,Riverview
+CL-1421,2026-09-25,Friday,9,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech D,10,0.00,Riverview
+CL-1422,2026-09-25,Friday,9,web form,maintenance,no,job_completed,yes,yes,Tech B,45,114.79,Tampa
+CL-1423,2026-09-25,Friday,9,web form,heating repair,no,job_completed,yes,yes,Tech B,123,240.64,Plant City
+CL-1424,2026-09-25,Friday,10,phone,AC repair,no,job_completed,yes,yes,Tech D,89,208.54,Valrico
+CL-1425,2026-09-25,Friday,10,phone,install consult,no,job_completed,yes,yes,Tech C,33,0.00,Riverview
+CL-1426,2026-09-25,Friday,10,phone,maintenance,no,job_completed,yes,yes,Tech A,50,152.30,Brandon
+CL-1427,2026-09-25,Friday,10,web form,heating repair,no,job_completed,yes,yes,Tech C,113,234.26,Valrico
+CL-1428,2026-09-25,Friday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,116,220.78,Valrico
+CL-1429,2026-09-25,Friday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,41,82.19,Valrico
+CL-1430,2026-09-25,Friday,12,phone,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1431,2026-09-25,Friday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,33,105.45,Brandon
+CL-1432,2026-09-25,Friday,14,web form,maintenance,no,missed,no,no,,0,0.00,Riverview
+CL-1433,2026-09-25,Friday,15,phone,AC repair,no,answered_no_job,yes,no,Tech C,13,0.00,Riverview
+CL-1434,2026-09-25,Friday,15,phone,AC repair,no,job_completed,yes,yes,Tech D,84,169.16,Plant City
+CL-1435,2026-09-25,Friday,16,phone,maintenance,no,job_completed,yes,yes,Tech A,59,117.58,Valrico
+CL-1436,2026-09-25,Friday,16,phone,heating repair,no,answered_no_job,yes,no,Tech C,14,0.00,Brandon
+CL-1437,2026-09-25,Friday,17,phone,maintenance,yes,job_completed,yes,yes,Tech A,56,198.84,Valrico
+CL-1438,2026-09-25,Friday,17,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1439,2026-09-26,Saturday,7,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1440,2026-09-26,Saturday,7,web form,maintenance,no,job_completed,yes,yes,Tech B,52,113.80,Valrico
+CL-1441,2026-09-26,Saturday,7,phone,maintenance,no,job_completed,yes,yes,Tech A,48,133.62,Riverview
+CL-1442,2026-09-26,Saturday,7,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,31,101.65,Brandon
+CL-1443,2026-09-26,Saturday,8,phone,install consult,no,job_completed,yes,yes,Tech A,49,0.00,Valrico
+CL-1444,2026-09-26,Saturday,8,phone,install consult,no,job_completed,yes,yes,Tech B,48,0.00,Plant City
+CL-1445,2026-09-26,Saturday,8,phone,install consult,no,job_completed,yes,yes,Tech B,44,0.00,Brandon
+CL-1446,2026-09-26,Saturday,9,phone,AC repair,no,job_completed,yes,yes,Tech C,124,177.33,Tampa
+CL-1447,2026-09-26,Saturday,9,web form,maintenance,no,answered_no_job,yes,no,Tech B,13,0.00,Valrico
+CL-1448,2026-09-26,Saturday,9,web form,install consult,no,job_completed,yes,yes,Tech A,41,0.00,Plant City
+CL-1449,2026-09-26,Saturday,10,web form,install consult,no,job_completed,yes,yes,Tech A,38,0.00,Valrico
+CL-1450,2026-09-26,Saturday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,90,230.39,Riverview
+CL-1451,2026-09-26,Saturday,10,phone,heating repair,no,job_completed,yes,yes,Tech C,86,220.87,Riverview
+CL-1452,2026-09-26,Saturday,10,phone,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1453,2026-09-26,Saturday,11,phone,install consult,no,job_completed,yes,yes,Tech D,39,0.00,Plant City
+CL-1454,2026-09-26,Saturday,11,web form,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1455,2026-09-26,Saturday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,31,103.00,Valrico
+CL-1456,2026-09-26,Saturday,12,phone,maintenance,no,job_completed,yes,yes,Tech B,44,124.62,Tampa
+CL-1457,2026-09-26,Saturday,12,phone,maintenance,no,job_completed,yes,yes,Tech A,53,147.27,Brandon
+CL-1458,2026-09-26,Saturday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,46,80.40,Riverview
+CL-1459,2026-09-26,Saturday,15,web form,heating repair,no,job_completed,yes,yes,Tech A,97,207.39,Riverview
+CL-1460,2026-09-26,Saturday,15,phone,AC repair,no,job_completed,yes,yes,Tech D,77,177.24,Tampa
+CL-1461,2026-09-26,Saturday,15,web form,install consult,no,job_completed,yes,yes,Tech C,39,0.00,Riverview
+CL-1462,2026-09-26,Saturday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,122,210.74,Plant City
+CL-1463,2026-09-26,Saturday,16,phone,AC repair,no,job_completed,yes,yes,Tech B,117,170.44,Plant City
+CL-1464,2026-09-26,Saturday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,96,206.04,Valrico
+CL-1465,2026-09-26,Saturday,17,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,28,76.51,Riverview
+CL-1466,2026-09-28,Monday,7,phone,maintenance,no,answered_no_job,yes,no,Tech A,13,0.00,Brandon
+CL-1467,2026-09-28,Monday,7,web form,maintenance,no,job_completed,yes,yes,Tech B,67,148.46,Tampa
+CL-1468,2026-09-28,Monday,8,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,29,94.43,Riverview
+CL-1469,2026-09-28,Monday,8,web form,maintenance,no,job_completed,yes,yes,Tech A,57,136.26,Brandon
+CL-1470,2026-09-28,Monday,8,phone,install consult,no,job_completed,yes,yes,Tech A,42,0.00,Riverview
+CL-1471,2026-09-28,Monday,8,phone,install consult,no,job_completed,yes,yes,Tech A,35,0.00,Brandon
+CL-1472,2026-09-28,Monday,9,phone,install consult,no,job_completed,yes,yes,Tech C,53,0.00,Tampa
+CL-1473,2026-09-28,Monday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,53,116.41,Valrico
+CL-1474,2026-09-28,Monday,9,phone,AC repair,no,job_completed,yes,yes,Tech B,83,200.33,Valrico
+CL-1475,2026-09-28,Monday,9,web form,heating repair,no,job_completed,yes,yes,Tech D,122,219.40,Plant City
+CL-1476,2026-09-28,Monday,10,phone,install consult,no,job_completed,yes,yes,Tech A,43,0.00,Plant City
+CL-1477,2026-09-28,Monday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,116,214.55,Riverview
+CL-1478,2026-09-28,Monday,11,phone,maintenance,no,job_completed,yes,yes,Tech B,71,146.47,Valrico
+CL-1479,2026-09-28,Monday,11,phone,install consult,no,job_completed,yes,yes,Tech D,36,0.00,Brandon
+CL-1480,2026-09-28,Monday,11,phone,install consult,no,job_completed,yes,yes,Tech B,41,0.00,Brandon
+CL-1481,2026-09-28,Monday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,30,102.10,Valrico
+CL-1482,2026-09-28,Monday,12,phone,maintenance,no,job_completed,yes,yes,Tech A,55,121.70,Brandon
+CL-1483,2026-09-28,Monday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,37,97.05,Riverview
+CL-1484,2026-09-28,Monday,12,phone,AC repair,no,job_completed,yes,yes,Tech C,84,166.49,Tampa
+CL-1485,2026-09-28,Monday,13,phone,AC repair,no,job_completed,yes,yes,Tech C,95,188.33,Tampa
+CL-1486,2026-09-28,Monday,14,phone,maintenance,no,job_completed,yes,yes,Tech D,61,132.24,Plant City
+CL-1487,2026-09-28,Monday,15,web form,AC repair,no,job_completed,yes,yes,Tech A,78,221.71,Tampa
+CL-1488,2026-09-28,Monday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,44,102.71,Tampa
+CL-1489,2026-09-28,Monday,16,phone,heating repair,no,answered_no_job,yes,no,Tech A,14,0.00,Brandon
+CL-1490,2026-09-28,Monday,17,phone,maintenance,no,job_completed,yes,yes,Tech B,60,122.91,Plant City
+CL-1491,2026-09-28,Monday,17,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1492,2026-09-28,Monday,18,phone,heating repair,no,missed,no,no,,0,0.00,Brandon
+CL-1493,2026-09-28,Monday,18,phone,maintenance,no,job_completed,yes,yes,Tech B,58,119.88,Brandon
+CL-1494,2026-09-28,Monday,18,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1495,2026-09-29,Tuesday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,80,221.00,Valrico
+CL-1496,2026-09-29,Tuesday,7,phone,maintenance,no,job_completed,yes,yes,Tech B,59,151.64,Riverview
+CL-1497,2026-09-29,Tuesday,7,phone,maintenance,no,job_completed,yes,yes,Tech B,53,146.25,Riverview
+CL-1498,2026-09-29,Tuesday,8,phone,maintenance,no,job_completed,yes,yes,Tech B,55,140.58,Valrico
+CL-1499,2026-09-29,Tuesday,9,phone,install consult,no,answered_no_job,yes,no,Tech C,8,0.00,Plant City
+CL-1500,2026-09-29,Tuesday,9,phone,install consult,no,job_completed,yes,yes,Tech D,47,0.00,Tampa
+CL-1501,2026-09-29,Tuesday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,34,84.56,Tampa
+CL-1502,2026-09-29,Tuesday,10,phone,AC repair,no,job_completed,yes,yes,Tech A,97,204.13,Valrico
+CL-1503,2026-09-29,Tuesday,10,phone,install consult,no,job_completed,yes,yes,Tech D,46,0.00,Tampa
+CL-1504,2026-09-29,Tuesday,10,web form,maintenance,no,job_completed,yes,yes,Tech B,66,112.23,Valrico
+CL-1505,2026-09-29,Tuesday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,38,103.42,Plant City
+CL-1506,2026-09-29,Tuesday,11,phone,heating repair,no,job_completed,yes,yes,Tech D,131,235.25,Valrico
+CL-1507,2026-09-29,Tuesday,12,phone,maintenance,no,missed,no,no,,0,0.00,Valrico
+CL-1508,2026-09-29,Tuesday,13,phone,heating repair,no,answered_no_job,yes,no,Tech D,19,0.00,Brandon
+CL-1509,2026-09-29,Tuesday,14,phone,heating repair,no,job_completed,yes,yes,Tech A,118,242.68,Tampa
+CL-1510,2026-09-29,Tuesday,15,phone,heating repair,no,job_completed,yes,yes,Tech B,108,213.18,Brandon
+CL-1511,2026-09-29,Tuesday,16,phone,heating repair,no,job_completed,yes,yes,Tech C,116,204.17,Valrico
+CL-1512,2026-09-29,Tuesday,16,web form,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1513,2026-09-29,Tuesday,17,phone,maintenance,no,missed,no,no,,0,0.00,Valrico
+CL-1514,2026-09-29,Tuesday,17,phone,install consult,yes,job_completed,yes,yes,Tech A,39,0.00,Brandon
+CL-1515,2026-09-29,Tuesday,17,web form,heating repair,no,missed,no,no,,0,0.00,Plant City
+CL-1516,2026-09-29,Tuesday,18,phone,install consult,no,job_completed,yes,yes,Tech A,38,0.00,Valrico
+CL-1517,2026-09-30,Wednesday,7,web form,heating repair,no,missed,no,no,,0,0.00,Tampa
+CL-1518,2026-09-30,Wednesday,8,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1519,2026-09-30,Wednesday,8,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,41,100.72,Riverview
+CL-1520,2026-09-30,Wednesday,9,phone,heating repair,no,job_completed,yes,yes,Tech A,81,225.17,Brandon
+CL-1521,2026-09-30,Wednesday,9,phone,heating repair,no,job_completed,yes,yes,Tech A,84,223.13,Tampa
+CL-1522,2026-09-30,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,114,193.54,Tampa
+CL-1523,2026-09-30,Wednesday,10,web form,install consult,no,job_completed,yes,yes,Tech C,43,0.00,Tampa
+CL-1524,2026-09-30,Wednesday,10,web form,heating repair,no,missed,no,no,,0,0.00,Brandon
+CL-1525,2026-09-30,Wednesday,11,phone,install consult,no,job_completed,yes,yes,Tech B,47,0.00,Brandon
+CL-1526,2026-09-30,Wednesday,11,phone,maintenance,no,missed,no,no,,0,0.00,Brandon
+CL-1527,2026-09-30,Wednesday,11,phone,heating repair,no,answered_no_job,yes,no,Tech D,18,0.00,Tampa
+CL-1528,2026-09-30,Wednesday,11,phone,AC repair,no,job_completed,yes,yes,Tech B,100,203.37,Riverview
+CL-1529,2026-09-30,Wednesday,12,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Brandon
+CL-1530,2026-09-30,Wednesday,12,phone,maintenance,no,missed,no,no,,0,0.00,Plant City
+CL-1531,2026-09-30,Wednesday,13,web form,AC repair,no,job_completed,yes,yes,Tech C,101,218.99,Plant City
+CL-1532,2026-09-30,Wednesday,13,web form,install consult,no,job_completed,yes,yes,Tech D,46,0.00,Plant City
+CL-1533,2026-09-30,Wednesday,14,web form,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1534,2026-09-30,Wednesday,14,web form,AC repair,no,job_completed,yes,yes,Tech D,107,170.06,Brandon
+CL-1535,2026-09-30,Wednesday,15,web form,AC repair,no,job_completed,yes,yes,Tech A,124,163.44,Valrico
+CL-1536,2026-09-30,Wednesday,15,web form,AC repair,no,job_completed,yes,yes,Tech D,91,166.96,Riverview
+CL-1537,2026-09-30,Wednesday,15,phone,maintenance,no,job_completed,yes,yes,Tech B,56,139.71,Tampa
+CL-1538,2026-09-30,Wednesday,16,phone,maintenance,no,job_completed,yes,yes,Tech A,56,129.57,Plant City
+CL-1539,2026-09-30,Wednesday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,32,90.97,Riverview
+CL-1540,2026-09-30,Wednesday,17,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Brandon
+CL-1541,2026-09-30,Wednesday,17,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1542,2026-09-30,Wednesday,17,phone,maintenance,yes,job_completed,yes,yes,Tech A,70,196.99,Tampa
+CL-1543,2026-10-01,Thursday,7,phone,install consult,no,job_completed,yes,yes,Tech A,48,0.00,Plant City
+CL-1544,2026-10-01,Thursday,7,phone,AC repair,no,missed,no,no,,0,0.00,Valrico
+CL-1545,2026-10-01,Thursday,8,phone,AC repair,no,job_completed,yes,yes,Tech C,94,185.50,Plant City
+CL-1546,2026-10-01,Thursday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,83,182.36,Brandon
+CL-1547,2026-10-01,Thursday,9,web form,install consult,no,job_completed,yes,yes,Tech A,37,0.00,Plant City
+CL-1548,2026-10-01,Thursday,9,phone,install consult,no,job_completed,yes,yes,Tech B,42,0.00,Riverview
+CL-1549,2026-10-01,Thursday,9,phone,heating repair,no,job_completed,yes,yes,Tech C,90,228.37,Riverview
+CL-1550,2026-10-01,Thursday,9,web form,heating repair,no,job_completed,yes,yes,Tech D,122,183.75,Riverview
+CL-1551,2026-10-01,Thursday,9,phone,AC repair,no,job_completed,yes,yes,Tech A,94,208.33,Riverview
+CL-1552,2026-10-01,Thursday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,32,85.88,Brandon
+CL-1553,2026-10-01,Thursday,10,phone,AC repair,no,job_completed,yes,yes,Tech D,101,187.83,Plant City
+CL-1554,2026-10-01,Thursday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,120,173.56,Tampa
+CL-1555,2026-10-01,Thursday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,88,204.74,Riverview
+CL-1556,2026-10-01,Thursday,12,phone,install consult,no,job_completed,yes,yes,Tech A,33,0.00,Plant City
+CL-1557,2026-10-01,Thursday,12,phone,maintenance,no,missed,no,no,,0,0.00,Brandon
+CL-1558,2026-10-01,Thursday,13,phone,AC repair,no,job_completed,yes,yes,Tech A,120,175.22,Plant City
+CL-1559,2026-10-01,Thursday,13,phone,install consult,no,job_completed,yes,yes,Tech C,35,0.00,Tampa
+CL-1560,2026-10-01,Thursday,13,web form,install consult,no,job_completed,yes,yes,Tech B,35,0.00,Riverview
+CL-1561,2026-10-01,Thursday,13,web form,maintenance,no,job_completed,yes,yes,Tech A,73,129.17,Valrico
+CL-1562,2026-10-01,Thursday,14,phone,heating repair,no,job_completed,yes,yes,Tech D,108,229.59,Tampa
+CL-1563,2026-10-01,Thursday,14,phone,maintenance,no,job_completed,yes,yes,Tech C,57,129.15,Plant City
+CL-1564,2026-10-01,Thursday,14,phone,install consult,no,job_completed,yes,yes,Tech C,51,0.00,Riverview
+CL-1565,2026-10-01,Thursday,15,phone,maintenance,no,job_completed,yes,yes,Tech B,73,152.93,Plant City
+CL-1566,2026-10-01,Thursday,15,web form,AC repair,no,job_completed,yes,yes,Tech D,81,165.16,Valrico
+CL-1567,2026-10-01,Thursday,15,phone,heating repair,no,job_completed,yes,yes,Tech C,131,210.33,Riverview
+CL-1568,2026-10-01,Thursday,16,phone,AC repair,no,missed,no,no,,0,0.00,Tampa
+CL-1569,2026-10-01,Thursday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,42,79.78,Riverview
+CL-1570,2026-10-01,Thursday,16,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech B,17,0.00,Plant City
+CL-1571,2026-10-01,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech B,50,0.00,Plant City
+CL-1572,2026-10-01,Thursday,16,phone,install consult,no,answered_no_job,yes,no,Tech B,15,0.00,Riverview
+CL-1573,2026-10-01,Thursday,17,web form,AC repair,no,job_completed,yes,yes,Tech B,123,190.56,Plant City
+CL-1574,2026-10-02,Friday,7,phone,heating repair,no,answered_no_job,yes,no,Tech A,10,0.00,Brandon
+CL-1575,2026-10-02,Friday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,77,206.18,Valrico
+CL-1576,2026-10-02,Friday,8,phone,install consult,no,job_completed,yes,yes,Tech C,38,0.00,Tampa
+CL-1577,2026-10-02,Friday,9,phone,maintenance,no,answered_no_job,yes,no,Tech B,10,0.00,Plant City
+CL-1578,2026-10-02,Friday,9,phone,maintenance,no,job_completed,yes,yes,Tech D,65,140.10,Riverview
+CL-1579,2026-10-02,Friday,9,phone,maintenance,no,job_completed,yes,yes,Tech B,47,141.20,Brandon
+CL-1580,2026-10-02,Friday,9,phone,AC repair,no,job_completed,yes,yes,Tech D,98,218.03,Valrico
+CL-1581,2026-10-02,Friday,10,phone,install consult,no,job_completed,yes,yes,Tech D,46,0.00,Valrico
+CL-1582,2026-10-02,Friday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,34,90.78,Brandon
+CL-1583,2026-10-02,Friday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,107,212.97,Brandon
+CL-1584,2026-10-02,Friday,11,phone,AC repair,no,answered_no_job,yes,no,Tech A,16,0.00,Brandon
+CL-1585,2026-10-02,Friday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,101,245.63,Riverview
+CL-1586,2026-10-02,Friday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,109,169.38,Riverview
+CL-1587,2026-10-02,Friday,11,web form,install consult,no,job_completed,yes,yes,Tech C,47,0.00,Brandon
+CL-1588,2026-10-02,Friday,11,web form,heating repair,no,job_completed,yes,yes,Tech B,116,216.57,Tampa
+CL-1589,2026-10-02,Friday,12,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,30,89.41,Valrico
+CL-1590,2026-10-02,Friday,12,phone,heating repair,no,job_completed,yes,yes,Tech C,85,221.55,Brandon
+CL-1591,2026-10-02,Friday,12,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech C,10,0.00,Tampa
+CL-1592,2026-10-02,Friday,13,phone,maintenance,no,job_completed,yes,yes,Tech A,45,133.03,Riverview
+CL-1593,2026-10-02,Friday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,47,91.06,Tampa
+CL-1594,2026-10-02,Friday,14,phone,heating repair,no,missed,no,no,,0,0.00,Plant City
+CL-1595,2026-10-02,Friday,14,phone,maintenance,no,job_completed,yes,yes,Tech C,55,123.94,Riverview
+CL-1596,2026-10-02,Friday,15,phone,install consult,no,job_completed,yes,yes,Tech B,43,0.00,Brandon
+CL-1597,2026-10-02,Friday,15,phone,heating repair,no,job_completed,yes,yes,Tech C,127,186.58,Brandon
+CL-1598,2026-10-02,Friday,15,phone,AC repair,no,job_completed,yes,yes,Tech D,113,195.28,Brandon
+CL-1599,2026-10-02,Friday,16,phone,maintenance,no,job_completed,yes,yes,Tech A,71,114.75,Plant City
+CL-1600,2026-10-02,Friday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,41,105.20,Brandon
+CL-1601,2026-10-02,Friday,16,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,30,84.06,Tampa
+CL-1602,2026-10-02,Friday,18,phone,AC repair,no,missed,no,no,,0,0.00,Riverview
+CL-1603,2026-10-02,Friday,18,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,43,84.25,Brandon
+CL-1604,2026-10-02,Friday,18,phone,maintenance,no,job_completed,yes,yes,Tech A,53,139.23,Valrico
+CL-1605,2026-10-03,Saturday,7,phone,maintenance,no,job_completed,yes,yes,Tech A,60,125.61,Tampa
+CL-1606,2026-10-03,Saturday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,100,177.95,Brandon
+CL-1607,2026-10-03,Saturday,8,phone,heating repair,no,job_completed,yes,yes,Tech A,94,239.87,Plant City
+CL-1608,2026-10-03,Saturday,8,web form,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1609,2026-10-03,Saturday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,41,89.75,Riverview
+CL-1610,2026-10-03,Saturday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,106,181.44,Tampa
+CL-1611,2026-10-03,Saturday,10,phone,maintenance,no,job_completed,yes,yes,Tech A,54,127.29,Brandon
+CL-1612,2026-10-03,Saturday,11,phone,install consult,no,job_completed,yes,yes,Tech C,45,0.00,Valrico
+CL-1613,2026-10-03,Saturday,11,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1614,2026-10-03,Saturday,12,web form,maintenance,no,job_completed,yes,yes,Tech A,63,132.85,Plant City
+CL-1615,2026-10-03,Saturday,12,phone,install consult,no,job_completed,yes,yes,Tech A,47,0.00,Tampa
+CL-1616,2026-10-03,Saturday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,41,89.71,Riverview
+CL-1617,2026-10-03,Saturday,14,web form,install consult,no,job_completed,yes,yes,Tech C,36,0.00,Tampa
+CL-1618,2026-10-03,Saturday,14,phone,AC repair,no,job_completed,yes,yes,Tech A,76,181.43,Tampa
+CL-1619,2026-10-03,Saturday,14,phone,maintenance,no,answered_no_job,yes,no,Tech B,13,0.00,Brandon
+CL-1620,2026-10-03,Saturday,15,web form,maintenance,no,job_completed,yes,yes,Tech A,54,130.91,Tampa
+CL-1621,2026-10-03,Saturday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,42,102.80,Tampa
+CL-1622,2026-10-03,Saturday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,126,203.84,Riverview
+CL-1623,2026-10-03,Saturday,17,web form,AC repair,no,missed,no,no,,0,0.00,Brandon
+CL-1624,2026-10-05,Monday,7,phone,maintenance,no,job_completed,yes,yes,Tech A,45,138.50,Riverview
+CL-1625,2026-10-05,Monday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,90,200.54,Valrico
+CL-1626,2026-10-05,Monday,8,web form,heating repair,no,job_completed,yes,yes,Tech C,131,228.35,Brandon
+CL-1627,2026-10-05,Monday,9,phone,AC repair,no,answered_no_job,yes,no,Tech D,14,0.00,Plant City
+CL-1628,2026-10-05,Monday,9,web form,heating repair,no,job_completed,yes,yes,Tech C,104,219.28,Tampa
+CL-1629,2026-10-05,Monday,10,phone,AC repair,no,job_completed,yes,yes,Tech C,115,192.10,Plant City
+CL-1630,2026-10-05,Monday,10,phone,maintenance,no,job_completed,yes,yes,Tech D,49,144.33,Brandon
+CL-1631,2026-10-05,Monday,10,phone,install consult,no,job_completed,yes,yes,Tech D,50,0.00,Tampa
+CL-1632,2026-10-05,Monday,10,phone,install consult,no,job_completed,yes,yes,Tech A,45,0.00,Brandon
+CL-1633,2026-10-05,Monday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,94,213.23,Valrico
+CL-1634,2026-10-05,Monday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,32,83.70,Riverview
+CL-1635,2026-10-05,Monday,11,phone,maintenance,no,job_completed,yes,yes,Tech D,56,138.67,Tampa
+CL-1636,2026-10-05,Monday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,41,103.76,Riverview
+CL-1637,2026-10-05,Monday,13,web form,AC repair,no,answered_no_job,yes,no,Tech D,14,0.00,Tampa
+CL-1638,2026-10-05,Monday,14,phone,AC repair,no,job_completed,yes,yes,Tech B,117,183.78,Plant City
+CL-1639,2026-10-05,Monday,15,phone,AC repair,no,job_completed,yes,yes,Tech C,125,189.54,Tampa
+CL-1640,2026-10-05,Monday,15,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech C,17,0.00,Tampa
+CL-1641,2026-10-05,Monday,15,phone,install consult,no,answered_no_job,yes,no,Tech C,8,0.00,Valrico
+CL-1642,2026-10-05,Monday,16,web form,maintenance,no,answered_no_job,yes,no,Tech C,8,0.00,Brandon
+CL-1643,2026-10-05,Monday,17,phone,maintenance,no,job_completed,yes,yes,Tech A,73,121.65,Tampa
+CL-1644,2026-10-05,Monday,17,phone,install consult,no,missed,no,no,,0,0.00,Brandon
+CL-1645,2026-10-05,Monday,18,phone,heating repair,no,job_completed,yes,yes,Tech A,104,214.97,Tampa
+CL-1646,2026-10-05,Monday,18,phone,install consult,no,missed,no,no,,0,0.00,Plant City
+CL-1647,2026-10-06,Tuesday,7,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1648,2026-10-06,Tuesday,7,phone,heating repair,no,job_completed,yes,yes,Tech A,125,194.46,Brandon
+CL-1649,2026-10-06,Tuesday,7,web form,maintenance,no,job_completed,yes,yes,Tech B,50,149.84,Riverview
+CL-1650,2026-10-06,Tuesday,8,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,37,79.15,Riverview
+CL-1651,2026-10-06,Tuesday,8,web form,AC repair,no,job_completed,yes,yes,Tech A,82,182.19,Valrico
+CL-1652,2026-10-06,Tuesday,9,phone,maintenance,no,missed,no,no,,0,0.00,Valrico
+CL-1653,2026-10-06,Tuesday,9,phone,heating repair,no,job_completed,yes,yes,Tech C,125,183.86,Plant City
+CL-1654,2026-10-06,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech D,48,128.29,Valrico
+CL-1655,2026-10-06,Tuesday,9,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Tampa
+CL-1656,2026-10-06,Tuesday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,44,101.30,Tampa
+CL-1657,2026-10-06,Tuesday,10,web form,maintenance,no,job_completed,yes,yes,Tech B,70,134.21,Tampa
+CL-1658,2026-10-06,Tuesday,10,web form,install consult,no,job_completed,yes,yes,Tech A,47,0.00,Brandon
+CL-1659,2026-10-06,Tuesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,129,191.29,Riverview
+CL-1660,2026-10-06,Tuesday,11,phone,maintenance,no,job_completed,yes,yes,Tech B,60,150.20,Plant City
+CL-1661,2026-10-06,Tuesday,11,phone,install consult,no,job_completed,yes,yes,Tech D,45,0.00,Tampa
+CL-1662,2026-10-06,Tuesday,11,phone,AC repair,no,job_completed,yes,yes,Tech D,118,219.71,Brandon
+CL-1663,2026-10-06,Tuesday,11,phone,heating repair,no,job_completed,yes,yes,Tech D,133,181.20,Plant City
+CL-1664,2026-10-06,Tuesday,12,phone,AC repair,no,job_completed,yes,yes,Tech A,123,158.41,Brandon
+CL-1665,2026-10-06,Tuesday,12,phone,install consult,no,missed,no,no,,0,0.00,Plant City
+CL-1666,2026-10-06,Tuesday,13,phone,heating repair,no,job_completed,yes,yes,Tech A,96,180.50,Brandon
+CL-1667,2026-10-06,Tuesday,13,phone,AC repair,no,job_completed,yes,yes,Tech B,90,159.00,Plant City
+CL-1668,2026-10-06,Tuesday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,45,92.64,Riverview
+CL-1669,2026-10-06,Tuesday,14,phone,install consult,no,job_completed,yes,yes,Tech A,51,0.00,Tampa
+CL-1670,2026-10-06,Tuesday,14,web form,heating repair,no,job_completed,yes,yes,Tech C,121,238.26,Valrico
+CL-1671,2026-10-06,Tuesday,15,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1672,2026-10-06,Tuesday,16,phone,install consult,no,job_completed,yes,yes,Tech A,38,0.00,Tampa
+CL-1673,2026-10-06,Tuesday,16,web form,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1674,2026-10-06,Tuesday,16,phone,AC repair,no,job_completed,yes,yes,Tech C,90,207.13,Tampa
+CL-1675,2026-10-06,Tuesday,17,web form,maintenance,no,job_completed,yes,yes,Tech A,68,152.98,Riverview
+CL-1676,2026-10-06,Tuesday,17,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Brandon
+CL-1677,2026-10-06,Tuesday,18,phone,AC repair,yes,job_completed,yes,yes,Tech B,120,242.47,Riverview
+CL-1678,2026-10-06,Tuesday,18,web form,heating repair,no,job_completed,yes,yes,Tech A,111,208.52,Valrico
+CL-1679,2026-10-07,Wednesday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,85,217.43,Valrico
+CL-1680,2026-10-07,Wednesday,7,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1681,2026-10-07,Wednesday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,57,151.90,Plant City
+CL-1682,2026-10-07,Wednesday,9,phone,maintenance,no,job_completed,yes,yes,Tech A,69,149.65,Plant City
+CL-1683,2026-10-07,Wednesday,10,web form,maintenance,no,job_completed,yes,yes,Tech D,67,144.45,Riverview
+CL-1684,2026-10-07,Wednesday,10,web form,heating repair,no,job_completed,yes,yes,Tech A,122,240.00,Tampa
+CL-1685,2026-10-07,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,86,236.36,Tampa
+CL-1686,2026-10-07,Wednesday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,40,105.99,Riverview
+CL-1687,2026-10-07,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech D,121,243.03,Valrico
+CL-1688,2026-10-07,Wednesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,28,102.37,Valrico
+CL-1689,2026-10-07,Wednesday,11,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech C,17,0.00,Valrico
+CL-1690,2026-10-07,Wednesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,32,103.37,Brandon
+CL-1691,2026-10-07,Wednesday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,43,96.98,Plant City
+CL-1692,2026-10-07,Wednesday,12,phone,install consult,no,job_completed,yes,yes,Tech A,51,0.00,Valrico
+CL-1693,2026-10-07,Wednesday,13,phone,heating repair,no,job_completed,yes,yes,Tech C,81,218.51,Brandon
+CL-1694,2026-10-07,Wednesday,13,web form,maintenance,no,answered_no_job,yes,no,Tech C,13,0.00,Riverview
+CL-1695,2026-10-07,Wednesday,14,phone,AC repair,no,job_completed,yes,yes,Tech B,117,181.58,Plant City
+CL-1696,2026-10-07,Wednesday,15,web form,AC repair,no,job_completed,yes,yes,Tech C,102,157.28,Tampa
+CL-1697,2026-10-07,Wednesday,15,phone,heating repair,no,job_completed,yes,yes,Tech D,111,185.80,Riverview
+CL-1698,2026-10-07,Wednesday,15,phone,AC repair,no,job_completed,yes,yes,Tech C,83,177.89,Riverview
+CL-1699,2026-10-07,Wednesday,15,phone,install consult,no,answered_no_job,yes,no,Tech A,19,0.00,Valrico
+CL-1700,2026-10-07,Wednesday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,30,87.71,Valrico
+CL-1701,2026-10-07,Wednesday,16,phone,heating repair,no,job_completed,yes,yes,Tech C,134,248.43,Plant City
+CL-1702,2026-10-07,Wednesday,16,phone,install consult,no,job_completed,yes,yes,Tech B,52,0.00,Tampa
+CL-1703,2026-10-07,Wednesday,17,phone,maintenance,no,job_completed,yes,yes,Tech A,54,119.62,Valrico
+CL-1704,2026-10-07,Wednesday,17,phone,AC repair,no,missed,no,no,,0,0.00,Plant City
+CL-1705,2026-10-07,Wednesday,17,phone,install consult,no,job_completed,yes,yes,Tech A,48,0.00,Plant City
+CL-1706,2026-10-07,Wednesday,18,phone,heating repair,no,job_completed,yes,yes,Tech B,97,198.08,Riverview
+CL-1707,2026-10-08,Thursday,7,web form,AC repair,no,job_completed,yes,yes,Tech A,77,191.01,Brandon
+CL-1708,2026-10-08,Thursday,7,phone,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1709,2026-10-08,Thursday,7,web form,install consult,no,job_completed,yes,yes,Tech B,46,0.00,Brandon
+CL-1710,2026-10-08,Thursday,8,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,36,92.53,Tampa
+CL-1711,2026-10-08,Thursday,9,web form,AC repair,no,job_completed,yes,yes,Tech C,112,203.39,Brandon
+CL-1712,2026-10-08,Thursday,9,web form,maintenance,no,job_completed,yes,yes,Tech A,61,122.33,Brandon
+CL-1713,2026-10-08,Thursday,10,phone,AC repair,no,job_completed,yes,yes,Tech A,124,207.87,Riverview
+CL-1714,2026-10-08,Thursday,10,phone,heating repair,no,job_completed,yes,yes,Tech D,87,234.61,Valrico
+CL-1715,2026-10-08,Thursday,11,phone,install consult,no,job_completed,yes,yes,Tech C,40,0.00,Brandon
+CL-1716,2026-10-08,Thursday,11,phone,AC repair,no,job_completed,yes,yes,Tech A,80,214.02,Brandon
+CL-1717,2026-10-08,Thursday,12,phone,maintenance,no,missed,no,no,,0,0.00,Plant City
+CL-1718,2026-10-08,Thursday,12,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,40,90.77,Tampa
+CL-1719,2026-10-08,Thursday,12,web form,install consult,no,job_completed,yes,yes,Tech B,41,0.00,Brandon
+CL-1720,2026-10-08,Thursday,13,phone,install consult,no,job_completed,yes,yes,Tech D,42,0.00,Tampa
+CL-1721,2026-10-08,Thursday,14,phone,maintenance,no,job_completed,yes,yes,Tech B,46,147.42,Brandon
+CL-1722,2026-10-08,Thursday,14,phone,maintenance,no,job_completed,yes,yes,Tech B,61,117.05,Riverview
+CL-1723,2026-10-08,Thursday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,36,80.51,Brandon
+CL-1724,2026-10-08,Thursday,15,phone,install consult,no,job_completed,yes,yes,Tech B,36,0.00,Brandon
+CL-1725,2026-10-08,Thursday,15,web form,maintenance,no,job_completed,yes,yes,Tech A,54,120.08,Brandon
+CL-1726,2026-10-08,Thursday,15,web form,AC repair,no,job_completed,yes,yes,Tech B,124,194.85,Plant City
+CL-1727,2026-10-08,Thursday,15,web form,heating repair,no,missed,no,no,,0,0.00,Tampa
+CL-1728,2026-10-08,Thursday,16,phone,install consult,no,job_completed,yes,yes,Tech A,43,0.00,Riverview
+CL-1729,2026-10-08,Thursday,16,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech C,17,0.00,Plant City
+CL-1730,2026-10-08,Thursday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,128,223.56,Plant City
+CL-1731,2026-10-08,Thursday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,113,213.60,Plant City
+CL-1732,2026-10-08,Thursday,17,phone,maintenance,no,job_completed,yes,yes,Tech B,70,135.33,Tampa
+CL-1733,2026-10-08,Thursday,17,phone,AC repair,yes,job_completed,yes,yes,Tech A,94,278.62,Valrico
+CL-1734,2026-10-08,Thursday,18,phone,heating repair,no,missed,no,no,,0,0.00,Valrico
+CL-1735,2026-10-08,Thursday,18,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,33,86.53,Riverview
+CL-1736,2026-10-09,Friday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,96,240.39,Plant City
+CL-1737,2026-10-09,Friday,7,phone,AC repair,no,job_completed,yes,yes,Tech B,102,215.42,Valrico
+CL-1738,2026-10-09,Friday,9,phone,maintenance,no,job_completed,yes,yes,Tech B,64,145.67,Valrico
+CL-1739,2026-10-09,Friday,9,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,45,101.60,Plant City
+CL-1740,2026-10-09,Friday,9,phone,maintenance,no,job_completed,yes,yes,Tech A,72,147.80,Riverview
+CL-1741,2026-10-09,Friday,10,web form,install consult,no,job_completed,yes,yes,Tech C,32,0.00,Riverview
+CL-1742,2026-10-09,Friday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,81,205.96,Valrico
+CL-1743,2026-10-09,Friday,10,phone,AC repair,no,job_completed,yes,yes,Tech D,87,165.33,Brandon
+CL-1744,2026-10-09,Friday,11,phone,heating repair,no,job_completed,yes,yes,Tech B,85,236.74,Tampa
+CL-1745,2026-10-09,Friday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,28,81.03,Plant City
+CL-1746,2026-10-09,Friday,11,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Valrico
+CL-1747,2026-10-09,Friday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,32,92.25,Brandon
+CL-1748,2026-10-09,Friday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,43,104.89,Valrico
+CL-1749,2026-10-09,Friday,12,web form,heating repair,no,answered_no_job,yes,no,Tech B,9,0.00,Brandon
+CL-1750,2026-10-09,Friday,12,web form,AC repair,no,job_completed,yes,yes,Tech B,111,169.65,Brandon
+CL-1751,2026-10-09,Friday,13,web form,filter / diagnostic,no,job_completed,yes,yes,Tech A,43,103.35,Brandon
+CL-1752,2026-10-09,Friday,13,phone,install consult,no,job_completed,yes,yes,Tech D,37,0.00,Tampa
+CL-1753,2026-10-09,Friday,14,phone,install consult,no,job_completed,yes,yes,Tech A,50,0.00,Tampa
+CL-1754,2026-10-09,Friday,14,web form,filter / diagnostic,no,job_completed,yes,yes,Tech B,29,98.59,Brandon
+CL-1755,2026-10-09,Friday,15,web form,install consult,no,job_completed,yes,yes,Tech C,34,0.00,Brandon
+CL-1756,2026-10-09,Friday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,42,93.89,Valrico
+CL-1757,2026-10-09,Friday,15,phone,maintenance,no,job_completed,yes,yes,Tech D,72,142.67,Riverview
+CL-1758,2026-10-09,Friday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,118,248.45,Plant City
+CL-1759,2026-10-09,Friday,16,phone,install consult,no,job_completed,yes,yes,Tech A,50,0.00,Valrico
+CL-1760,2026-10-09,Friday,17,phone,install consult,no,job_completed,yes,yes,Tech A,40,0.00,Brandon
+CL-1761,2026-10-09,Friday,18,phone,maintenance,yes,job_completed,yes,yes,Tech A,55,228.58,Tampa
+CL-1762,2026-10-10,Saturday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,100,180.78,Plant City
+CL-1763,2026-10-10,Saturday,8,web form,AC repair,no,answered_no_job,yes,no,Tech B,9,0.00,Tampa
+CL-1764,2026-10-10,Saturday,9,phone,AC repair,no,job_completed,yes,yes,Tech D,104,216.34,Plant City
+CL-1765,2026-10-10,Saturday,9,phone,AC repair,no,job_completed,yes,yes,Tech B,82,214.26,Valrico
+CL-1766,2026-10-10,Saturday,9,phone,maintenance,no,answered_no_job,yes,no,Tech C,16,0.00,Riverview
+CL-1767,2026-10-10,Saturday,10,web form,AC repair,no,job_completed,yes,yes,Tech D,126,162.64,Brandon
+CL-1768,2026-10-10,Saturday,10,phone,maintenance,no,job_completed,yes,yes,Tech C,68,140.47,Brandon
+CL-1769,2026-10-10,Saturday,10,phone,AC repair,no,job_completed,yes,yes,Tech D,116,201.27,Brandon
+CL-1770,2026-10-10,Saturday,11,phone,maintenance,no,job_completed,yes,yes,Tech B,46,128.46,Plant City
+CL-1771,2026-10-10,Saturday,11,phone,maintenance,no,job_completed,yes,yes,Tech C,69,134.13,Valrico
+CL-1772,2026-10-10,Saturday,11,phone,AC repair,no,job_completed,yes,yes,Tech B,92,171.13,Riverview
+CL-1773,2026-10-10,Saturday,12,web form,AC repair,no,job_completed,yes,yes,Tech C,109,168.17,Plant City
+CL-1774,2026-10-10,Saturday,13,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,34,86.15,Riverview
+CL-1775,2026-10-10,Saturday,13,phone,maintenance,no,job_completed,yes,yes,Tech D,66,131.81,Valrico
+CL-1776,2026-10-10,Saturday,14,phone,heating repair,no,answered_no_job,yes,no,Tech C,9,0.00,Brandon
+CL-1777,2026-10-10,Saturday,15,phone,install consult,no,job_completed,yes,yes,Tech B,45,0.00,Riverview
+CL-1778,2026-10-10,Saturday,16,phone,AC repair,no,answered_no_job,yes,no,Tech C,11,0.00,Plant City
+CL-1779,2026-10-12,Monday,7,web form,heating repair,no,job_completed,yes,yes,Tech B,102,182.52,Plant City
+CL-1780,2026-10-12,Monday,7,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Valrico
+CL-1781,2026-10-12,Monday,8,phone,install consult,no,job_completed,yes,yes,Tech A,52,0.00,Riverview
+CL-1782,2026-10-12,Monday,8,phone,maintenance,no,job_completed,yes,yes,Tech A,72,141.40,Brandon
+CL-1783,2026-10-12,Monday,9,phone,install consult,no,answered_no_job,yes,no,Tech A,13,0.00,Brandon
+CL-1784,2026-10-12,Monday,9,phone,install consult,no,job_completed,yes,yes,Tech C,53,0.00,Valrico
+CL-1785,2026-10-12,Monday,9,phone,install consult,no,job_completed,yes,yes,Tech D,50,0.00,Valrico
+CL-1786,2026-10-12,Monday,9,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,46,103.06,Riverview
+CL-1787,2026-10-12,Monday,10,phone,install consult,no,job_completed,yes,yes,Tech A,33,0.00,Tampa
+CL-1788,2026-10-12,Monday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,97,184.50,Brandon
+CL-1789,2026-10-12,Monday,11,web form,heating repair,no,job_completed,yes,yes,Tech C,100,232.28,Brandon
+CL-1790,2026-10-12,Monday,12,phone,maintenance,no,answered_no_job,yes,no,Tech B,10,0.00,Brandon
+CL-1791,2026-10-12,Monday,12,phone,install consult,no,missed,no,no,,0,0.00,Valrico
+CL-1792,2026-10-12,Monday,13,phone,heating repair,no,job_completed,yes,yes,Tech B,124,227.26,Tampa
+CL-1793,2026-10-12,Monday,14,phone,heating repair,no,job_completed,yes,yes,Tech B,101,185.36,Brandon
+CL-1794,2026-10-12,Monday,14,phone,maintenance,no,job_completed,yes,yes,Tech B,63,115.68,Brandon
+CL-1795,2026-10-12,Monday,14,phone,AC repair,no,missed,no,no,,0,0.00,Plant City
+CL-1796,2026-10-12,Monday,15,phone,heating repair,no,job_completed,yes,yes,Tech B,124,221.48,Riverview
+CL-1797,2026-10-12,Monday,15,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech D,10,0.00,Plant City
+CL-1798,2026-10-12,Monday,16,phone,AC repair,no,job_completed,yes,yes,Tech A,95,186.13,Brandon
+CL-1799,2026-10-12,Monday,16,phone,maintenance,no,answered_no_job,yes,no,Tech B,9,0.00,Tampa
+CL-1800,2026-10-12,Monday,17,phone,AC repair,no,job_completed,yes,yes,Tech B,123,157.34,Plant City
+CL-1801,2026-10-12,Monday,17,phone,maintenance,no,answered_no_job,yes,no,Tech B,13,0.00,Tampa
+CL-1802,2026-10-12,Monday,17,web form,maintenance,no,job_completed,yes,yes,Tech B,65,115.56,Plant City
+CL-1803,2026-10-12,Monday,17,phone,heating repair,no,job_completed,yes,yes,Tech A,96,221.74,Riverview
+CL-1804,2026-10-12,Monday,18,phone,AC repair,yes,job_completed,yes,yes,Tech A,107,266.74,Valrico
+CL-1805,2026-10-12,Monday,18,phone,maintenance,yes,job_completed,yes,yes,Tech B,60,197.80,Valrico
+CL-1806,2026-10-12,Monday,18,phone,install consult,no,job_completed,yes,yes,Tech B,39,0.00,Riverview
+CL-1807,2026-10-12,Monday,18,phone,filter / diagnostic,no,job_completed,yes,yes,Tech A,38,77.65,Plant City
+CL-1808,2026-10-13,Tuesday,7,web form,AC repair,no,job_completed,yes,yes,Tech A,106,203.48,Riverview
+CL-1809,2026-10-13,Tuesday,8,web form,heating repair,no,job_completed,yes,yes,Tech B,112,210.32,Plant City
+CL-1810,2026-10-13,Tuesday,8,phone,AC repair,no,job_completed,yes,yes,Tech A,106,191.51,Riverview
+CL-1811,2026-10-13,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,73,152.26,Plant City
+CL-1812,2026-10-13,Tuesday,9,phone,AC repair,no,job_completed,yes,yes,Tech A,110,166.17,Riverview
+CL-1813,2026-10-13,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,73,128.28,Valrico
+CL-1814,2026-10-13,Tuesday,9,phone,maintenance,no,job_completed,yes,yes,Tech C,54,123.66,Valrico
+CL-1815,2026-10-13,Tuesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,89,232.67,Plant City
+CL-1816,2026-10-13,Tuesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,106,202.35,Brandon
+CL-1817,2026-10-13,Tuesday,10,phone,AC repair,no,job_completed,yes,yes,Tech B,107,168.80,Plant City
+CL-1818,2026-10-13,Tuesday,10,phone,maintenance,no,job_completed,yes,yes,Tech D,52,148.84,Brandon
+CL-1819,2026-10-13,Tuesday,11,phone,heating repair,no,job_completed,yes,yes,Tech B,109,238.38,Valrico
+CL-1820,2026-10-13,Tuesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,34,94.99,Brandon
+CL-1821,2026-10-13,Tuesday,11,phone,maintenance,no,job_completed,yes,yes,Tech A,49,150.99,Brandon
+CL-1822,2026-10-13,Tuesday,12,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1823,2026-10-13,Tuesday,12,phone,heating repair,no,job_completed,yes,yes,Tech A,91,238.16,Valrico
+CL-1824,2026-10-13,Tuesday,13,phone,install consult,no,missed,no,no,,0,0.00,Tampa
+CL-1825,2026-10-13,Tuesday,13,phone,maintenance,no,missed,no,no,,0,0.00,Plant City
+CL-1826,2026-10-13,Tuesday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,41,97.41,Valrico
+CL-1827,2026-10-13,Tuesday,14,phone,install consult,no,job_completed,yes,yes,Tech A,51,0.00,Tampa
+CL-1828,2026-10-13,Tuesday,14,phone,AC repair,no,answered_no_job,yes,no,Tech C,11,0.00,Valrico
+CL-1829,2026-10-13,Tuesday,14,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,46,78.48,Plant City
+CL-1830,2026-10-13,Tuesday,15,phone,AC repair,no,missed,no,no,,0,0.00,Riverview
+CL-1831,2026-10-13,Tuesday,15,phone,AC repair,no,answered_no_job,yes,no,Tech C,9,0.00,Plant City
+CL-1832,2026-10-13,Tuesday,15,phone,install consult,no,job_completed,yes,yes,Tech B,39,0.00,Tampa
+CL-1833,2026-10-13,Tuesday,16,phone,maintenance,no,job_completed,yes,yes,Tech A,52,142.59,Brandon
+CL-1834,2026-10-13,Tuesday,16,phone,install consult,no,job_completed,yes,yes,Tech B,46,0.00,Riverview
+CL-1835,2026-10-13,Tuesday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,96,235.23,Brandon
+CL-1836,2026-10-13,Tuesday,16,phone,install consult,no,job_completed,yes,yes,Tech B,52,0.00,Riverview
+CL-1837,2026-10-13,Tuesday,16,phone,maintenance,no,missed,no,no,,0,0.00,Riverview
+CL-1838,2026-10-13,Tuesday,17,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1839,2026-10-13,Tuesday,17,phone,heating repair,no,missed,no,no,,0,0.00,Brandon
+CL-1840,2026-10-13,Tuesday,17,web form,heating repair,no,missed,no,no,,0,0.00,Tampa
+CL-1841,2026-10-13,Tuesday,17,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,37,97.39,Riverview
+CL-1842,2026-10-13,Tuesday,18,web form,maintenance,no,missed,no,no,,0,0.00,Riverview
+CL-1843,2026-10-13,Tuesday,18,phone,heating repair,no,job_completed,yes,yes,Tech B,96,239.89,Brandon
+CL-1844,2026-10-14,Wednesday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,80,229.62,Brandon
+CL-1845,2026-10-14,Wednesday,7,web form,heating repair,no,answered_no_job,yes,no,Tech A,9,0.00,Plant City
+CL-1846,2026-10-14,Wednesday,7,phone,heating repair,no,job_completed,yes,yes,Tech B,120,251.91,Riverview
+CL-1847,2026-10-14,Wednesday,7,web form,install consult,no,job_completed,yes,yes,Tech B,38,0.00,Tampa
+CL-1848,2026-10-14,Wednesday,8,phone,AC repair,no,job_completed,yes,yes,Tech B,90,190.09,Tampa
+CL-1849,2026-10-14,Wednesday,8,phone,heating repair,no,job_completed,yes,yes,Tech C,94,188.61,Tampa
+CL-1850,2026-10-14,Wednesday,9,phone,maintenance,no,job_completed,yes,yes,Tech B,47,128.53,Brandon
+CL-1851,2026-10-14,Wednesday,9,phone,heating repair,no,job_completed,yes,yes,Tech C,85,190.94,Valrico
+CL-1852,2026-10-14,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech B,112,206.25,Brandon
+CL-1853,2026-10-14,Wednesday,10,phone,heating repair,no,job_completed,yes,yes,Tech A,115,211.29,Valrico
+CL-1854,2026-10-14,Wednesday,10,phone,maintenance,no,job_completed,yes,yes,Tech C,62,139.31,Plant City
+CL-1855,2026-10-14,Wednesday,10,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,36,97.94,Riverview
+CL-1856,2026-10-14,Wednesday,11,web form,maintenance,no,job_completed,yes,yes,Tech C,45,141.83,Valrico
+CL-1857,2026-10-14,Wednesday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,29,92.98,Brandon
+CL-1858,2026-10-14,Wednesday,12,phone,filter / diagnostic,no,job_completed,yes,yes,Tech C,45,88.23,Tampa
+CL-1859,2026-10-14,Wednesday,13,phone,AC repair,no,job_completed,yes,yes,Tech A,105,175.62,Riverview
+CL-1860,2026-10-14,Wednesday,13,web form,AC repair,no,job_completed,yes,yes,Tech A,114,185.13,Tampa
+CL-1861,2026-10-14,Wednesday,13,phone,install consult,no,job_completed,yes,yes,Tech A,32,0.00,Tampa
+CL-1862,2026-10-14,Wednesday,13,web form,maintenance,no,job_completed,yes,yes,Tech C,49,113.50,Riverview
+CL-1863,2026-10-14,Wednesday,13,phone,maintenance,no,job_completed,yes,yes,Tech D,44,117.37,Brandon
+CL-1864,2026-10-14,Wednesday,14,web form,heating repair,no,job_completed,yes,yes,Tech D,99,181.90,Plant City
+CL-1865,2026-10-14,Wednesday,15,phone,heating repair,no,job_completed,yes,yes,Tech A,97,196.38,Brandon
+CL-1866,2026-10-14,Wednesday,15,web form,filter / diagnostic,no,job_completed,yes,yes,Tech D,44,81.16,Tampa
+CL-1867,2026-10-14,Wednesday,15,phone,filter / diagnostic,no,job_completed,yes,yes,Tech D,39,84.25,Brandon
+CL-1868,2026-10-14,Wednesday,15,phone,heating repair,no,job_completed,yes,yes,Tech A,93,179.86,Plant City
+CL-1869,2026-10-14,Wednesday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,116,204.02,Plant City
+CL-1870,2026-10-14,Wednesday,16,phone,heating repair,no,job_completed,yes,yes,Tech A,102,217.52,Plant City
+CL-1871,2026-10-14,Wednesday,17,web form,AC repair,no,job_completed,yes,yes,Tech B,108,219.39,Tampa
+CL-1872,2026-10-14,Wednesday,17,phone,maintenance,yes,job_completed,yes,yes,Tech A,55,212.27,Valrico
+CL-1873,2026-10-14,Wednesday,18,web form,AC repair,no,job_completed,yes,yes,Tech A,97,166.54,Valrico
+CL-1874,2026-10-15,Thursday,7,phone,install consult,no,job_completed,yes,yes,Tech A,45,0.00,Tampa
+CL-1875,2026-10-15,Thursday,7,phone,install consult,no,answered_no_job,yes,no,Tech B,19,0.00,Riverview
+CL-1876,2026-10-15,Thursday,7,web form,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1877,2026-10-15,Thursday,8,web form,heating repair,no,job_completed,yes,yes,Tech A,115,185.76,Tampa
+CL-1878,2026-10-15,Thursday,8,phone,install consult,no,job_completed,yes,yes,Tech C,44,0.00,Plant City
+CL-1879,2026-10-15,Thursday,9,phone,filter / diagnostic,no,answered_no_job,yes,no,Tech D,8,0.00,Valrico
+CL-1880,2026-10-15,Thursday,9,web form,AC repair,no,job_completed,yes,yes,Tech C,83,162.30,Valrico
+CL-1881,2026-10-15,Thursday,9,phone,heating repair,no,answered_no_job,yes,no,Tech C,17,0.00,Riverview
+CL-1882,2026-10-15,Thursday,9,phone,AC repair,no,job_completed,yes,yes,Tech C,113,221.39,Tampa
+CL-1883,2026-10-15,Thursday,10,web form,install consult,no,job_completed,yes,yes,Tech B,39,0.00,Riverview
+CL-1884,2026-10-15,Thursday,10,web form,AC repair,no,answered_no_job,yes,no,Tech B,9,0.00,Plant City
+CL-1885,2026-10-15,Thursday,11,phone,heating repair,no,job_completed,yes,yes,Tech D,92,233.72,Brandon
+CL-1886,2026-10-15,Thursday,11,web form,maintenance,no,job_completed,yes,yes,Tech B,71,144.92,Tampa
+CL-1887,2026-10-15,Thursday,11,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,44,96.68,Tampa
+CL-1888,2026-10-15,Thursday,12,phone,heating repair,no,job_completed,yes,yes,Tech B,117,196.88,Riverview
+CL-1889,2026-10-15,Thursday,13,phone,install consult,no,job_completed,yes,yes,Tech C,32,0.00,Riverview
+CL-1890,2026-10-15,Thursday,13,phone,maintenance,no,job_completed,yes,yes,Tech A,47,151.01,Brandon
+CL-1891,2026-10-15,Thursday,14,phone,maintenance,no,job_completed,yes,yes,Tech C,62,137.23,Tampa
+CL-1892,2026-10-15,Thursday,15,web form,heating repair,no,job_completed,yes,yes,Tech C,118,214.77,Brandon
+CL-1893,2026-10-15,Thursday,15,phone,maintenance,no,job_completed,yes,yes,Tech D,74,126.30,Tampa
+CL-1894,2026-10-15,Thursday,16,phone,heating repair,no,job_completed,yes,yes,Tech B,92,242.53,Riverview
+CL-1895,2026-10-15,Thursday,16,phone,AC repair,no,job_completed,yes,yes,Tech C,120,164.34,Valrico
+CL-1896,2026-10-15,Thursday,16,web form,maintenance,no,job_completed,yes,yes,Tech C,68,116.97,Brandon
+CL-1897,2026-10-15,Thursday,16,phone,maintenance,no,job_completed,yes,yes,Tech C,50,131.13,Tampa
+CL-1898,2026-10-15,Thursday,17,phone,maintenance,no,job_completed,yes,yes,Tech B,69,152.37,Riverview
+CL-1899,2026-10-15,Thursday,18,phone,AC repair,no,missed,no,no,,0,0.00,Valrico
+CL-1900,2026-10-15,Thursday,18,web form,install consult,yes,job_completed,yes,yes,Tech B,43,0.00,Tampa
+CL-1901,2026-10-15,Thursday,18,phone,maintenance,no,answered_no_job,yes,no,Tech A,16,0.00,Tampa
+CL-1902,2026-10-16,Friday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,88,192.20,Riverview
+CL-1903,2026-10-16,Friday,7,web form,heating repair,no,answered_no_job,yes,no,Tech B,19,0.00,Brandon
+CL-1904,2026-10-16,Friday,8,phone,heating repair,no,job_completed,yes,yes,Tech C,89,202.11,Tampa
+CL-1905,2026-10-16,Friday,8,web form,heating repair,no,job_completed,yes,yes,Tech B,94,208.09,Valrico
+CL-1906,2026-10-16,Friday,9,web form,heating repair,no,job_completed,yes,yes,Tech C,126,178.50,Valrico
+CL-1907,2026-10-16,Friday,9,web form,install consult,no,job_completed,yes,yes,Tech D,44,0.00,Valrico
+CL-1908,2026-10-16,Friday,9,web form,maintenance,no,job_completed,yes,yes,Tech A,73,152.06,Valrico
+CL-1909,2026-10-16,Friday,10,web form,filter / diagnostic,no,job_completed,yes,yes,Tech C,29,81.28,Brandon
+CL-1910,2026-10-16,Friday,10,web form,heating repair,no,job_completed,yes,yes,Tech D,127,235.43,Tampa
+CL-1911,2026-10-16,Friday,10,web form,heating repair,no,job_completed,yes,yes,Tech C,93,208.26,Plant City
+CL-1912,2026-10-16,Friday,10,phone,maintenance,no,job_completed,yes,yes,Tech B,46,144.76,Riverview
+CL-1913,2026-10-16,Friday,11,web form,filter / diagnostic,no,answered_no_job,yes,no,Tech B,13,0.00,Tampa
+CL-1914,2026-10-16,Friday,11,web form,AC repair,no,job_completed,yes,yes,Tech B,113,173.29,Riverview
+CL-1915,2026-10-16,Friday,11,web form,heating repair,no,job_completed,yes,yes,Tech A,130,189.07,Riverview
+CL-1916,2026-10-16,Friday,12,web form,filter / diagnostic,no,missed,no,no,,0,0.00,Riverview
+CL-1917,2026-10-16,Friday,12,phone,heating repair,no,missed,no,no,,0,0.00,Riverview
+CL-1918,2026-10-16,Friday,13,web form,heating repair,no,answered_no_job,yes,no,Tech D,18,0.00,Riverview
+CL-1919,2026-10-16,Friday,13,web form,heating repair,no,job_completed,yes,yes,Tech D,87,248.62,Riverview
+CL-1920,2026-10-16,Friday,13,web form,maintenance,no,answered_no_job,yes,no,Tech C,12,0.00,Valrico
+CL-1921,2026-10-16,Friday,14,web form,maintenance,no,job_completed,yes,yes,Tech D,54,140.59,Plant City
+CL-1922,2026-10-16,Friday,14,phone,maintenance,no,job_completed,yes,yes,Tech B,47,119.55,Valrico
+CL-1923,2026-10-16,Friday,15,phone,heating repair,no,answered_no_job,yes,no,Tech A,19,0.00,Tampa
+CL-1924,2026-10-16,Friday,15,phone,maintenance,no,job_completed,yes,yes,Tech A,46,152.68,Plant City
+CL-1925,2026-10-16,Friday,15,web form,heating repair,no,job_completed,yes,yes,Tech D,100,242.83,Brandon
+CL-1926,2026-10-16,Friday,16,web form,maintenance,no,job_completed,yes,yes,Tech A,45,148.48,Brandon
+CL-1927,2026-10-16,Friday,16,phone,maintenance,no,job_completed,yes,yes,Tech B,54,137.54,Valrico
+CL-1928,2026-10-16,Friday,16,phone,AC repair,no,job_completed,yes,yes,Tech B,114,185.64,Tampa
+CL-1929,2026-10-16,Friday,17,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
+CL-1930,2026-10-16,Friday,17,web form,AC repair,no,job_completed,yes,yes,Tech A,109,203.41,Riverview
+CL-1931,2026-10-16,Friday,17,web form,maintenance,no,missed,no,no,,0,0.00,Plant City
+CL-1932,2026-10-16,Friday,18,phone,filter / diagnostic,no,missed,no,no,,0,0.00,Brandon
+CL-1933,2026-10-16,Friday,18,phone,maintenance,no,missed,no,no,,0,0.00,Brandon
+CL-1934,2026-10-16,Friday,18,phone,AC repair,no,answered_no_job,yes,no,Tech B,12,0.00,Plant City
+CL-1935,2026-10-16,Friday,18,web form,heating repair,yes,job_completed,yes,yes,Tech B,80,317.66,Tampa
+CL-1936,2026-10-17,Saturday,7,web form,AC repair,no,job_completed,yes,yes,Tech B,97,185.36,Brandon
+CL-1937,2026-10-17,Saturday,8,phone,maintenance,no,job_completed,yes,yes,Tech B,71,120.30,Plant City
+CL-1938,2026-10-17,Saturday,9,phone,install consult,no,job_completed,yes,yes,Tech A,47,0.00,Riverview
+CL-1939,2026-10-17,Saturday,9,web form,install consult,no,job_completed,yes,yes,Tech A,32,0.00,Riverview
+CL-1940,2026-10-17,Saturday,10,phone,install consult,no,job_completed,yes,yes,Tech A,36,0.00,Tampa
+CL-1941,2026-10-17,Saturday,10,phone,heating repair,no,job_completed,yes,yes,Tech C,82,207.06,Plant City
+CL-1942,2026-10-17,Saturday,11,phone,filter / diagnostic,no,job_completed,yes,yes,Tech B,40,90.95,Valrico
+CL-1943,2026-10-17,Saturday,11,phone,heating repair,no,job_completed,yes,yes,Tech C,96,207.30,Plant City
+CL-1944,2026-10-17,Saturday,11,phone,heating repair,no,job_completed,yes,yes,Tech B,127,202.50,Riverview
+CL-1945,2026-10-17,Saturday,12,web form,heating repair,no,job_completed,yes,yes,Tech C,109,246.46,Brandon
+CL-1946,2026-10-17,Saturday,15,phone,maintenance,no,answered_no_job,yes,no,Tech C,13,0.00,Valrico
+CL-1947,2026-10-17,Saturday,16,phone,heating repair,no,job_completed,yes,yes,Tech C,134,205.70,Valrico
+CL-1948,2026-10-17,Saturday,18,phone,maintenance,no,missed,no,no,,0,0.00,Tampa
