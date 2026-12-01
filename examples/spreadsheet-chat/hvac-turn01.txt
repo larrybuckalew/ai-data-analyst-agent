@@ -1,0 +1,38 @@
+Question: Which hour of the day has the most missed calls, and how many is that?
+Answer: Hour 17 has the most missed calls with 25.
+Model: nvidia/nemotron-3.5-lightning:free
+Retried: False
+Chart: /workspace/e2b-project/examples/spreadsheet-chat/hvac-turn01.png
+Error: (none)
+
+--- stdout ---
+ANSWER: Hour 17 has the most missed calls with 25.
+
+
+--- stderr ---
+
+
+--- code ---
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('/home/user/data.csv')
+df = df.replace('', pd.NA)
+
+missed = df[df['answered'] == 'no']
+hourly = missed.groupby('hour').size().reset_index(name='count')
+top = hourly.loc[hourly['count'].idxmax()]
+hour_val = int(top['hour'])
+count_val = int(top['count'])
+
+print(f"ANSWER: Hour {hour_val} has the most missed calls with {count_val}.")
+
+plt.bar(hourly['hour'].astype(str), hourly['count'])
+plt.title('Missed Calls by Hour of Day')
+plt.xlabel('Hour')
+plt.ylabel('Number of Missed Calls')
+plt.tight_layout()
+plt.savefig('/home/user/chart.png', dpi=140, bbox_inches='tight')
+plt.close()
