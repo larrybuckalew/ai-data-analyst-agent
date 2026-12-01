@@ -1,0 +1,10 @@
+e2b==2.67.1
+e2b-code-interpreter==2.11.14
+pandas==3.1.2
+matplotlib==3.11.2
+openai==3.61.0
+python-dotenv==1.2.4
+gradio==6.32.0
+pillow==13.0.0
+numpy==2.5.5
+openpyxl==3.1.5

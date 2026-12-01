@@ -37,13 +37,13 @@ In the chat demo, conversation history is kept on the host so follow-up question
 
 **Answer:** Miami-Dade at $589.14 per month.
 
-![Average ACA Silver monthly premium by Florida county](examples/aca-silver-by-county.png)
+![Average ACA Silver monthly premium by Florida county](examples/aca-silver-by-county.svg)
 
 **Question:** Compare average Medicare Advantage monthly premiums by county in a bar chart.
 
 **Answer:** Averages range from $0.00 (Manatee) to $46.38 (Lee); the unweighted average of the county averages is $22.25 per month.
 
-![Average Medicare Advantage monthly premiums by county](examples/ma-premiums-by-county.png)
+![Average Medicare Advantage monthly premiums by county](examples/ma-premiums-by-county.svg)
 
 These runs used `nvidia/nemotron-3.5-lightning:free`. Both answers were checked against the CSV. Logs, including the generated Python, are in `examples/`.
 
@@ -71,13 +71,13 @@ Upload a CSV or XLSX, or start from a synthetic sample, and ask follow-up questi
 
 **Answer:** Hour 17 has the most missed calls, with 25.
 
-![Missed HVAC calls by hour](examples/spreadsheet-chat/hvac-turn01.png)
+![Missed HVAC calls by hour](examples/spreadsheet-chat/hvac-turn01.svg)
 
 **Turn 2:** Now compare missed calls versus completed jobs by weekday.
 
 **Answer:** Tuesday had the most missed calls (32) and the most completed jobs (138). Saturday was quieter (12 missed, 88 completed). The shop is closed Sunday, so those counts are zero.
 
-![Missed HVAC calls vs completed jobs by weekday](examples/spreadsheet-chat/hvac-turn02.png)
+![Missed HVAC calls vs completed jobs by weekday](examples/spreadsheet-chat/hvac-turn02.svg)
 
 ### Salon sample — revenue and no-shows (Excel)
 
@@ -85,13 +85,13 @@ Upload a CSV or XLSX, or start from a synthetic sample, and ask follow-up questi
 
 **Answer:** Stylist C generated the most revenue: $32,330.00.
 
-![Salon revenue by stylist](examples/spreadsheet-chat/salon-turn01.png)
+![Salon revenue by stylist](examples/spreadsheet-chat/salon-turn01.svg)
 
 **Turn 2:** How do no-show rates compare by weekday?
 
 **Answer:** Saturday was highest at 13.2%, then Friday 8.3%, Wednesday 7.7%, Thursday 7.2%, and Tuesday 5.8%. The salon sample is open Tuesday–Saturday only.
 
-![Salon no-show rate by weekday](examples/spreadsheet-chat/salon-turn02.png)
+![Salon no-show rate by weekday](examples/spreadsheet-chat/salon-turn02.svg)
 
 Logs are in `examples/spreadsheet-chat/`. Sample workbooks are documented in `data/business/DATASET.md`.
 
@@ -119,10 +119,10 @@ python -m spreadsheet_chat.app
 | File | Fictional business | Contents |
 | --- | --- | --- |
 | `data/business/hvac_service_calls.csv` | Bay Breeze HVAC | Calls by hour, missed vs answered, job type, revenue |
-| `data/business/salon_bookings_revenue.xlsx` | Palm & Pine Salon | Bookings, services, completed / no-show / cancelled, revenue |
+| `data/business/salon_bookings_revenue.xlsx` (and `.csv`) | Palm & Pine Salon | Bookings, services, completed / no-show / cancelled, revenue |
 | `data/business/dental_appointments.csv` | Oak Street Family Dental | Appointments by provider and hour, no-shows, billed amount |
 
-Staff are labeled only as "Tech A", "Stylist B", "Provider A", and so on. There are no customer or patient names. These examples are illustrations of the tool, not results from real businesses.
+Staff are labeled only as "Tech A", "Stylist B", "Provider A", and so on. There are no customer or patient names. These examples are illustrations of the tool, not results from real businesses. Regenerate the Excel salon workbook with `python -m spreadsheet_chat.datasets`.
 
 ## How to run
 
