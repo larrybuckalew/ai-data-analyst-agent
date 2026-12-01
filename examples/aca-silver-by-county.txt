@@ -1,0 +1,45 @@
+Question: Which Florida county has the highest average ACA Silver monthly premium?
+Answer: The Florida county with the highest average ACA Silver monthly premium is Miami-Dade at $589.14 per month.
+Model: nvidia/nemotron-3.5-lightning:free
+Retried: False
+Chart: /workspace/e2b-project/examples/aca-silver-by-county.png
+Error: (none)
+
+--- stdout ---
+ANSWER: The Florida county with the highest average ACA Silver monthly premium is Miami-Dade at $589.14 per month.
+
+
+--- stderr ---
+
+
+--- code ---
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+DATA_PATH = '/home/user/data.csv'
+CHART_PATH = '/home/user/chart.png'
+
+df = pd.read_csv(DATA_PATH, na_values=[''])
+df['monthly_premium'] = pd.to_numeric(df['monthly_premium'], errors='coerce')
+
+fl_silver = df[(df['state'] == 'FL') & (df['market'] == 'ACA Marketplace') & (df['metal_level'] == 'Silver')]
+
+county_avg = fl_silver.groupby('county')['monthly_premium'].mean().dropna().sort_values(ascending=False)
+
+top_county = county_avg.index[0]
+top_avg = county_avg.values[0]
+
+print(f"ANSWER: The Florida county with the highest average ACA Silver monthly premium is {top_county} at ${top_avg:.2f} per month.")
+
+colors = ['gold' if c == top_county else 'steelblue' for c in county_avg.index]
+plt.figure(figsize=(10, 6))
+plt.bar(county_avg.index, county_avg.values, color=colors)
+plt.title('Average ACA Silver Monthly Premium by Florida County')
+plt.xlabel('County')
+plt.ylabel('Average Monthly Premium (USD)')
+plt.xticks(rotation=45, ha='right')
+plt.tight_layout()
+plt.savefig(CHART_PATH, dpi=140, bbox_inches='tight')
+plt.close()

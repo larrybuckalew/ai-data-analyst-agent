@@ -1,0 +1,54 @@
+Question: Compare average Medicare Advantage monthly premiums by county in a bar chart.
+Answer: Average Medicare Advantage monthly premiums by county range from $0.00 (Manatee) to $46.38 (Lee), overall average $22.25 per month.
+Model: nvidia/nemotron-3.5-lightning:free
+Retried: False
+Chart: /workspace/e2b-project/examples/ma-premiums-by-county.png
+Error: (none)
+
+--- stdout ---
+ANSWER: Average Medicare Advantage monthly premiums by county range from $0.00 (Manatee) to $46.38 (Lee), overall average $22.25 per month.
+Counties included: 14
+
+
+--- stderr ---
+
+
+--- code ---
+import pandas as pd
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+DATA_PATH = '/home/user/data.csv'
+CHART_PATH = '/home/user/chart.png'
+
+df = pd.read_csv(DATA_PATH)
+df['monthly_premium'] = pd.to_numeric(df['monthly_premium'], errors='coerce')
+df = df.replace('', np.nan)
+
+ma = df[df['market'] == 'Medicare Advantage']
+avg_by_county = ma.groupby('county')['monthly_premium'].mean().dropna().sort_values(ascending=False)
+
+if not avg_by_county.empty:
+    overall = avg_by_county.mean()
+    low_county = avg_by_county.idxmin()
+    high_county = avg_by_county.idxmax()
+    low_val = avg_by_county.min()
+    high_val = avg_by_county.max()
+    answer_line = (f"ANSWER: Average Medicare Advantage monthly premiums by county range from ${low_val:.2f} ({low_county}) "
+                   f"to ${high_val:.2f} ({high_county}), overall average ${overall:.2f} per month.")
+else:
+    answer_line = "ANSWER: No Medicare Advantage data available."
+
+print(answer_line)
+print(f"Counties included: {len(avg_by_county)}")
+
+plt.figure(figsize=(10, 6))
+avg_by_county.plot(kind='bar', color='steelblue')
+plt.title('Average Medicare Advantage Monthly Premium by County')
+plt.xlabel('County')
+plt.ylabel('Monthly Premium ($)')
+plt.tight_layout()
+plt.savefig(CHART_PATH, dpi=140, bbox_inches='tight')
+plt.close()
