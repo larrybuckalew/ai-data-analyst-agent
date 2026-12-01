@@ -9,6 +9,15 @@ This repo has two small demos that share that architecture:
 
 The included datasets are **synthetic**. They contain no customers, patients, members, or other PII.
 
+## Live demo
+
+A public Hugging Face Space runs both tools in one app, with two tabs and a 20-question session cap:
+
+**[huggingface.co/spaces/BuckalewFinancial/ai-data-analyst-agent](https://huggingface.co/spaces/BuckalewFinancial/ai-data-analyst-agent)**
+
+It uses Hugging Face's free ZeroGPU tier (Gradio Spaces on CPU Basic currently require a PRO plan). Visitors have a daily ZeroGPU time allowance. Please do not upload personal or client data.
+
+
 ## Architecture
 
 ```
