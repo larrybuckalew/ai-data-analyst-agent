@@ -1,0 +1,36 @@
+Question: Which stylist generated the most revenue, and how much was it?
+Answer: Stylist C generated the most revenue: $32330.00
+Model: nvidia/nemotron-3.5-lightning:free
+Retried: False
+Chart: /workspace/e2b-project/examples/spreadsheet-chat/salon-turn01.png
+Error: (none)
+
+--- stdout ---
+ANSWER: Stylist C generated the most revenue: $32330.00
+
+
+--- stderr ---
+
+
+--- code ---
+import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+
+df = pd.read_csv('/home/user/data/bookings.csv')
+
+stylist_revenue = df.groupby('stylist')['revenue_usd'].sum()
+top_stylist = stylist_revenue.idxmax()
+top_revenue = stylist_revenue.max()
+
+print(f"ANSWER: {top_stylist} generated the most revenue: ${top_revenue:.2f}")
+
+top_stylists = stylist_revenue.nlargest(5)
+plt.bar(top_stylists.index, top_stylists.values)
+plt.title('Top Stylists by Revenue')
+plt.ylabel('Revenue (USD)')
+plt.xlabel('Stylist')
+plt.tight_layout()
+plt.savefig('/home/user/chart.png', dpi=140, bbox_inches='tight')
+plt.close()
